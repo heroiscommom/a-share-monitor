@@ -1,871 +1,41 @@
 {
-  "updated_at": "2026-12-07 17:15:51",
+  "updated_at": "2026-12-08 19:30:57",
   "stocks": [
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "price": 11.86,
-      "supports": [
-        {
-          "price": 11.82,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -0.34,
-          "held_rate": 57.1,
-          "touch": 7,
-          "confidence": "中"
-        },
-        {
-          "price": 11.5,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -3.04,
-          "held_rate": 33.3,
-          "touch": 6,
-          "confidence": "中"
-        },
-        {
-          "price": 11.14,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -6.07,
-          "held_rate": 22.2,
-          "touch": 9,
-          "confidence": "中"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 12.04,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 1.52,
-          "held_rate": 66.7,
-          "touch": 6,
-          "confidence": "中"
-        },
-        {
-          "price": 12.4,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 4.55,
-          "held_rate": 42.9,
-          "touch": 7,
-          "confidence": "中"
-        },
-        {
-          "price": 12.59,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 6.16,
-          "held_rate": 16.7,
-          "touch": 6,
-          "confidence": "中"
-        }
-      ],
-      "risk": {
-        "score": 57,
-        "level": "观望",
-        "summary": "距支撑0.34%、压力1.52%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 11.82,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 0.34,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 93,
-          "advice": "接近支撑11.82（历史守住率57.1%/中），关注反弹信号",
-          "held_rate": 57.1,
-          "confidence": "中"
-        },
-        {
-          "price": 12.04,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 1.52,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 69,
-          "advice": "向压力12.04靠近（守住率66.7%），关注减仓时机",
-          "held_rate": 66.7,
-          "confidence": "中"
-        },
-        {
-          "price": 11.5,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 3.04,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 39,
-          "advice": "距支撑11.5较远（守住率33.3%），等待回调",
-          "held_rate": 33.3,
-          "confidence": "中"
-        },
-        {
-          "price": 12.4,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 4.55,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 9,
-          "advice": "距压力12.4较远（守住率42.9%），持仓观察",
-          "held_rate": 42.9,
-          "confidence": "中"
-        },
-        {
-          "price": 11.14,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 6.07,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑11.14较远（守住率22.2%），等待回调",
-          "held_rate": 22.2,
-          "confidence": "中"
-        },
-        {
-          "price": 12.59,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 6.16,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距压力12.59较远（守住率16.7%），持仓观察",
-          "held_rate": 16.7,
-          "confidence": "中"
-        }
-      ]
-    },
-    {
-      "code": "001289",
-      "name": "龙源电力",
-      "price": 13.98,
-      "supports": [
-        {
-          "price": 13.84,
-          "strength": "中",
-          "sources": [
-            "筹码密集",
-            "前低"
-          ],
-          "volume": 397936,
-          "distance_pct": -1.0,
-          "zone": {
-            "low": 13.7,
-            "high": 14.06,
-            "strength": 0.4143
-          },
-          "held_rate": 75.0,
-          "touch": 4,
-          "confidence": "中"
-        },
-        {
-          "price": 13.38,
-          "strength": "强",
-          "sources": [
-            "20日低点",
-            "60日低点",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -4.29,
-          "held_rate": 100.0,
-          "touch": 7,
-          "confidence": "中"
-        },
-        {
-          "price": 13.0,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -7.01,
-          "held_rate": 100.0,
-          "touch": 1,
-          "confidence": "低"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 14.14,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 1.14,
-          "held_rate": 75.0,
-          "touch": 12,
-          "confidence": "高"
-        },
-        {
-          "price": 14.32,
-          "strength": "中",
-          "sources": [
-            "筹码密集",
-            "前高"
-          ],
-          "volume": 495741,
-          "distance_pct": 2.43,
-          "zone": {
-            "low": 14.18,
-            "high": 14.45,
-            "strength": 0.5107
-          },
-          "held_rate": 63.2,
-          "touch": 19,
-          "confidence": "高"
-        },
-        {
-          "price": 14.54,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 4.01,
-          "held_rate": 54.2,
-          "touch": 24,
-          "confidence": "高"
-        }
-      ],
-      "risk": {
-        "score": 57,
-        "level": "观望",
-        "summary": "距支撑1.0%、压力1.14%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 13.84,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 1.0,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 80,
-          "advice": "接近支撑13.84（历史守住率75.0%/中），关注反弹信号",
-          "held_rate": 75.0,
-          "confidence": "中"
-        },
-        {
-          "price": 14.14,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 1.14,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 77,
-          "advice": "向压力14.14靠近（守住率75.0%），关注减仓时机",
-          "held_rate": 75.0,
-          "confidence": "高"
-        },
-        {
-          "price": 14.32,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 2.43,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 51,
-          "advice": "向压力14.32靠近（守住率63.2%），关注减仓时机",
-          "held_rate": 63.2,
-          "confidence": "高"
-        },
-        {
-          "price": 14.54,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 4.01,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 19,
-          "advice": "距压力14.54较远（守住率54.2%），持仓观察",
-          "held_rate": 54.2,
-          "confidence": "高"
-        },
-        {
-          "price": 13.38,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 4.29,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 14,
-          "advice": "距支撑13.38较远（守住率100.0%），等待回调",
-          "held_rate": 100.0,
-          "confidence": "中"
-        },
-        {
-          "price": 13.0,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 7.01,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑13.0较远（守住率100.0%），等待回调",
-          "held_rate": 100.0,
-          "confidence": "低"
-        }
-      ]
-    },
-    {
-      "code": "600664",
-      "name": "哈药股份",
-      "price": 4.67,
-      "supports": [
-        {
-          "price": 4.53,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -3.0,
-          "held_rate": 66.7,
-          "touch": 6,
-          "confidence": "中"
-        },
-        {
-          "price": 4.42,
-          "strength": "强",
-          "sources": [
-            "20日低点",
-            "60日低点",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -5.35,
-          "held_rate": 28.6,
-          "touch": 7,
-          "confidence": "中"
-        },
-        {
-          "price": 4.26,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -8.78,
-          "held_rate": 0.0,
-          "touch": 4,
-          "confidence": "中"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 4.88,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 4.5,
-          "held_rate": 57.1,
-          "touch": 7,
-          "confidence": "中"
-        },
-        {
-          "price": 4.97,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 6.42,
-          "held_rate": 50.0,
-          "touch": 4,
-          "confidence": "中"
-        },
-        {
-          "price": 5.04,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 7.92,
-          "held_rate": 100.0,
-          "touch": 1,
-          "confidence": "低"
-        }
-      ],
-      "risk": {
-        "score": 42,
-        "level": "观望",
-        "summary": "距支撑3.0%、压力4.5%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 4.53,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 3.0,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 40,
-          "advice": "向支撑4.53靠近（守住率66.7%），准备观察入场时机",
-          "held_rate": 66.7,
-          "confidence": "中"
-        },
-        {
-          "price": 4.88,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 4.5,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 9,
-          "advice": "距压力4.88较远（守住率57.1%），持仓观察",
-          "held_rate": 57.1,
-          "confidence": "中"
-        },
-        {
-          "price": 4.42,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 5.35,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑4.42较远（守住率28.6%），等待回调",
-          "held_rate": 28.6,
-          "confidence": "中"
-        },
-        {
-          "price": 4.97,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 6.42,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距压力4.97较远（守住率50.0%），持仓观察",
-          "held_rate": 50.0,
-          "confidence": "中"
-        },
-        {
-          "price": 5.04,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 7.92,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距压力5.04较远（守住率100.0%），持仓观察",
-          "held_rate": 100.0,
-          "confidence": "低"
-        },
-        {
-          "price": 4.26,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 8.78,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑4.26较远（守住率0.0%），等待回调",
-          "held_rate": 0.0,
-          "confidence": "中"
-        }
-      ]
-    },
-    {
-      "code": "002437",
-      "name": "誉衡药业",
-      "price": 2.65,
-      "supports": [
-        {
-          "price": 2.64,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -0.38,
-          "held_rate": 37.1,
-          "touch": 35,
-          "confidence": "高"
-        },
-        {
-          "price": 2.59,
-          "strength": "强",
-          "sources": [
-            "前高",
-            "前低",
-            "20日低点",
-            "60日低点"
-          ],
-          "volume": 0,
-          "distance_pct": -2.26,
-          "held_rate": 54.2,
-          "touch": 24,
-          "confidence": "高"
-        },
-        {
-          "price": 2.55,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -3.77,
-          "held_rate": 40.0,
-          "touch": 35,
-          "confidence": "高"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 2.67,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 0.75,
-          "held_rate": 65.6,
-          "touch": 32,
-          "confidence": "高"
-        },
-        {
-          "price": 2.72,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 2.64,
-          "held_rate": 69.6,
-          "touch": 23,
-          "confidence": "高"
-        },
-        {
-          "price": 2.76,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 4.15,
-          "held_rate": 52.6,
-          "touch": 19,
-          "confidence": "高"
-        }
-      ],
-      "risk": {
-        "score": 49,
-        "level": "观望",
-        "summary": "距支撑0.38%、压力0.75%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 2.64,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 0.38,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 92,
-          "advice": "接近支撑2.64（历史守住率37.1%/高），关注反弹信号",
-          "held_rate": 37.1,
-          "confidence": "高"
-        },
-        {
-          "price": 2.67,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 0.75,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 85,
-          "advice": "接近压力2.67（历史守住率65.6%），关注突破或减仓",
-          "held_rate": 65.6,
-          "confidence": "高"
-        },
-        {
-          "price": 2.59,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 2.26,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 54,
-          "advice": "向支撑2.59靠近（守住率54.2%），准备观察入场时机",
-          "held_rate": 54.2,
-          "confidence": "高"
-        },
-        {
-          "price": 2.72,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 2.64,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 47,
-          "advice": "向压力2.72靠近（守住率69.6%），关注减仓时机",
-          "held_rate": 69.6,
-          "confidence": "高"
-        },
-        {
-          "price": 2.55,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 3.77,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 24,
-          "advice": "距支撑2.55较远（守住率40.0%），等待回调",
-          "held_rate": 40.0,
-          "confidence": "高"
-        },
-        {
-          "price": 2.76,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 4.15,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 16,
-          "advice": "距压力2.76较远（守住率52.6%），持仓观察",
-          "held_rate": 52.6,
-          "confidence": "高"
-        }
-      ]
-    },
-    {
-      "code": "601700",
-      "name": "风范股份",
-      "price": 4.71,
-      "supports": [
-        {
-          "price": 4.7,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -0.21,
-          "held_rate": 75.9,
-          "touch": 79,
-          "confidence": "高"
-        },
-        {
-          "price": 4.64,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -1.49,
-          "held_rate": 69.1,
-          "touch": 68,
-          "confidence": "高"
-        },
-        {
-          "price": 4.57,
-          "strength": "强",
-          "sources": [
-            "20日低点",
-            "60日低点",
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -2.97,
-          "held_rate": 60.3,
-          "touch": 63,
-          "confidence": "高"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 4.72,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 0.21,
-          "held_rate": 63.9,
-          "touch": 72,
-          "confidence": "高"
-        },
-        {
-          "price": 4.79,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 1.7,
-          "held_rate": 69.8,
-          "touch": 86,
-          "confidence": "高"
-        },
-        {
-          "price": 4.85,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 2.97,
-          "held_rate": 63.0,
-          "touch": 81,
-          "confidence": "高"
-        }
-      ],
-      "risk": {
-        "score": 52,
-        "level": "观望",
-        "summary": "距支撑0.21%、压力0.21%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 4.7,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 0.21,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 95,
-          "advice": "接近支撑4.7（历史守住率75.9%/高），关注反弹信号",
-          "held_rate": 75.9,
-          "confidence": "高"
-        },
-        {
-          "price": 4.72,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 0.21,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 95,
-          "advice": "接近压力4.72（历史守住率63.9%），关注突破或减仓",
-          "held_rate": 63.9,
-          "confidence": "高"
-        },
-        {
-          "price": 4.64,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 1.49,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 70,
-          "advice": "向支撑4.64靠近（守住率69.1%），准备观察入场时机",
-          "held_rate": 69.1,
-          "confidence": "高"
-        },
-        {
-          "price": 4.79,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 1.7,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 66,
-          "advice": "向压力4.79靠近（守住率69.8%），关注减仓时机",
-          "held_rate": 69.8,
-          "confidence": "高"
-        },
-        {
-          "price": 4.57,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 2.97,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 40,
-          "advice": "向支撑4.57靠近（守住率60.3%），准备观察入场时机",
-          "held_rate": 60.3,
-          "confidence": "高"
-        },
-        {
-          "price": 4.85,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 2.97,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 40,
-          "advice": "向压力4.85靠近（守住率63.0%），关注减仓时机",
-          "held_rate": 63.0,
-          "confidence": "高"
-        }
-      ]
-    },
     {
       "code": "159582",
       "name": "半导体ETF博时",
-      "price": 0.622,
+      "price": 0.641,
       "supports": [
+        {
+          "price": 0.64,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "筹码密集"
+          ],
+          "volume": 31915030,
+          "distance_pct": -0.16,
+          "zone": {
+            "low": 0.61,
+            "high": 0.66,
+            "strength": 0.5006
+          },
+          "held_rate": 72.7,
+          "touch": 11,
+          "confidence": "高"
+        },
+        {
+          "price": 0.63,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -1.72,
+          "held_rate": 87.5,
+          "touch": 8,
+          "confidence": "中"
+        },
         {
           "price": 0.62,
           "strength": "中",
@@ -874,67 +44,13 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -0.32,
-          "held_rate": 83.3,
-          "touch": 6,
-          "confidence": "中"
-        },
-        {
-          "price": 0.6,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -3.54,
-          "held_rate": 25.0,
-          "touch": 4,
-          "confidence": "中"
-        },
-        {
-          "price": 0.59,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -5.14,
-          "held_rate": 25.0,
-          "touch": 4,
+          "distance_pct": -3.28,
+          "held_rate": 85.7,
+          "touch": 7,
           "confidence": "中"
         }
       ],
       "resistances": [
-        {
-          "price": 0.63,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 1.29,
-          "held_rate": 50.0,
-          "touch": 2,
-          "confidence": "低"
-        },
-        {
-          "price": 0.64,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "筹码密集"
-          ],
-          "volume": 30257879,
-          "distance_pct": 2.89,
-          "zone": {
-            "low": 0.61,
-            "high": 0.66,
-            "strength": 0.4524
-          },
-          "held_rate": 20.0,
-          "touch": 5,
-          "confidence": "中"
-        },
         {
           "price": 0.66,
           "strength": "中",
@@ -943,81 +59,66 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 6.11,
+          "distance_pct": 2.96,
           "held_rate": 22.2,
           "touch": 9,
           "confidence": "中"
+        },
+        {
+          "price": 0.67,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 4.52,
+          "held_rate": 36.4,
+          "touch": 11,
+          "confidence": "高"
+        },
+        {
+          "price": 0.68,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 6.08,
+          "held_rate": 45.5,
+          "touch": 11,
+          "confidence": "高"
         }
       ],
       "risk": {
-        "score": 66,
+        "score": 83,
         "level": "可关注",
-        "summary": "距支撑0.32%、压力1.29%，支撑守住率83.3%"
+        "summary": "距支撑0.16%、压力2.96%，支撑守住率87.5%"
       },
       "alerts": [
         {
-          "price": 0.62,
+          "price": 0.64,
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 0.32,
+          "distance_pct": 0.16,
           "alert_level": "danger",
           "alert_text": "⚡ 即将触及",
-          "progress": 93,
-          "advice": "接近支撑0.62（历史守住率83.3%/中），关注反弹信号",
-          "held_rate": 83.3,
-          "confidence": "中"
+          "progress": 96,
+          "advice": "接近支撑0.64（历史守住率72.7%/高），关注反弹信号",
+          "held_rate": 72.7,
+          "confidence": "高"
         },
         {
           "price": 0.63,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 1.29,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 74,
-          "advice": "向压力0.63靠近（守住率50.0%），关注减仓时机",
-          "held_rate": 50.0,
-          "confidence": "低"
-        },
-        {
-          "price": 0.64,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 2.89,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 42,
-          "advice": "向压力0.64靠近（守住率20.0%），关注减仓时机",
-          "held_rate": 20.0,
-          "confidence": "中"
-        },
-        {
-          "price": 0.6,
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 3.54,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 29,
-          "advice": "距支撑0.6较远（守住率25.0%），等待回调",
-          "held_rate": 25.0,
-          "confidence": "中"
-        },
-        {
-          "price": 0.59,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 5.14,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑0.59较远（守住率25.0%），等待回调",
-          "held_rate": 25.0,
+          "distance_pct": 1.72,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 65,
+          "advice": "向支撑0.63靠近（守住率87.5%），准备观察入场时机",
+          "held_rate": 87.5,
           "confidence": "中"
         },
         {
@@ -1025,12 +126,926 @@
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
-          "distance_pct": 6.11,
+          "distance_pct": 2.96,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 40,
+          "advice": "向压力0.66靠近（守住率22.2%），关注减仓时机",
+          "held_rate": 22.2,
+          "confidence": "中"
+        },
+        {
+          "price": 0.62,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 3.28,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 34,
+          "advice": "距支撑0.62较远（守住率85.7%），等待回调",
+          "held_rate": 85.7,
+          "confidence": "中"
+        },
+        {
+          "price": 0.67,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 4.52,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 9,
+          "advice": "距压力0.67较远（守住率36.4%），持仓观察",
+          "held_rate": 36.4,
+          "confidence": "高"
+        },
+        {
+          "price": 0.68,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 6.08,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
-          "advice": "距压力0.66较远（守住率22.2%），持仓观察",
-          "held_rate": 22.2,
+          "advice": "距压力0.68较远（守住率45.5%），持仓观察",
+          "held_rate": 45.5,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "code": "600667",
+      "name": "太极实业",
+      "price": 12.3,
+      "supports": [
+        {
+          "price": 12.06,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -1.95,
+          "held_rate": 66.7,
+          "touch": 9,
+          "confidence": "中"
+        },
+        {
+          "price": 11.82,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -3.9,
+          "held_rate": 57.1,
+          "touch": 7,
+          "confidence": "中"
+        },
+        {
+          "price": 11.5,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -6.5,
+          "held_rate": 33.3,
+          "touch": 6,
+          "confidence": "中"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 12.4,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 0.81,
+          "held_rate": 42.9,
+          "touch": 7,
+          "confidence": "中"
+        },
+        {
+          "price": 12.59,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 2.36,
+          "held_rate": 16.7,
+          "touch": 6,
+          "confidence": "中"
+        },
+        {
+          "price": 13.03,
+          "strength": "弱",
+          "sources": [
+            "筹码密集"
+          ],
+          "volume": 39926442,
+          "distance_pct": 5.93,
+          "zone": {
+            "low": 11.65,
+            "high": 14.19,
+            "strength": 0.9744
+          },
+          "held_rate": 35.7,
+          "touch": 14,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 47,
+        "level": "观望",
+        "summary": "距支撑1.95%、压力0.81%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 12.4,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 0.81,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 83,
+          "advice": "接近压力12.4（历史守住率42.9%），关注突破或减仓",
+          "held_rate": 42.9,
+          "confidence": "中"
+        },
+        {
+          "price": 12.06,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 1.95,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 61,
+          "advice": "向支撑12.06靠近（守住率66.7%），准备观察入场时机",
+          "held_rate": 66.7,
+          "confidence": "中"
+        },
+        {
+          "price": 12.59,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 2.36,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 52,
+          "advice": "向压力12.59靠近（守住率16.7%），关注减仓时机",
+          "held_rate": 16.7,
+          "confidence": "中"
+        },
+        {
+          "price": 11.82,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 3.9,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 21,
+          "advice": "距支撑11.82较远（守住率57.1%），等待回调",
+          "held_rate": 57.1,
+          "confidence": "中"
+        },
+        {
+          "price": 13.03,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 5.93,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距压力13.03较远（守住率35.7%），持仓观察",
+          "held_rate": 35.7,
+          "confidence": "高"
+        },
+        {
+          "price": 11.5,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 6.5,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距支撑11.5较远（守住率33.3%），等待回调",
+          "held_rate": 33.3,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "code": "600664",
+      "name": "哈药股份",
+      "price": 5.14,
+      "supports": [
+        {
+          "price": 5.04,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -1.95,
+          "held_rate": 80.0,
+          "touch": 5,
+          "confidence": "中"
+        },
+        {
+          "price": 4.97,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -3.31,
+          "held_rate": 50.0,
+          "touch": 6,
+          "confidence": "中"
+        },
+        {
+          "price": 4.88,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -5.06,
+          "held_rate": 66.7,
+          "touch": 6,
+          "confidence": "中"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 5.34,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 3.89,
+          "held_rate": 16.7,
+          "touch": 6,
+          "confidence": "中"
+        },
+        {
+          "price": 5.67,
+          "strength": "弱",
+          "sources": [
+            "筹码密集"
+          ],
+          "volume": 103247191,
+          "distance_pct": 10.31,
+          "zone": {
+            "low": 4.53,
+            "high": 6.16,
+            "strength": 0.6895
+          },
+          "held_rate": 50.0,
+          "touch": 12,
+          "confidence": "高"
+        },
+        {
+          "price": 5.82,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "20日高点"
+          ],
+          "volume": 0,
+          "distance_pct": 13.23,
+          "held_rate": 72.7,
+          "touch": 11,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 60,
+        "level": "观望",
+        "summary": "距支撑1.95%、压力3.89%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 5.04,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 1.95,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 61,
+          "advice": "向支撑5.04靠近（守住率80.0%），准备观察入场时机",
+          "held_rate": 80.0,
+          "confidence": "中"
+        },
+        {
+          "price": 4.97,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 3.31,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 33,
+          "advice": "距支撑4.97较远（守住率50.0%），等待回调",
+          "held_rate": 50.0,
+          "confidence": "中"
+        },
+        {
+          "price": 5.34,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 3.89,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 22,
+          "advice": "距压力5.34较远（守住率16.7%），持仓观察",
+          "held_rate": 16.7,
+          "confidence": "中"
+        },
+        {
+          "price": 4.88,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 5.06,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距支撑4.88较远（守住率66.7%），等待回调",
+          "held_rate": 66.7,
+          "confidence": "中"
+        },
+        {
+          "price": 5.67,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 10.31,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距压力5.67较远（守住率50.0%），持仓观察",
+          "held_rate": 50.0,
+          "confidence": "高"
+        },
+        {
+          "price": 5.82,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 13.23,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距压力5.82较远（守住率72.7%），持仓观察",
+          "held_rate": 72.7,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "code": "601700",
+      "name": "风范股份",
+      "price": 4.9,
+      "supports": [
+        {
+          "price": 4.88,
+          "strength": "强",
+          "sources": [
+            "前高",
+            "筹码密集",
+            "前低"
+          ],
+          "volume": 2874435,
+          "distance_pct": -0.41,
+          "zone": {
+            "low": 4.68,
+            "high": 5.05,
+            "strength": 0.275
+          },
+          "held_rate": 58.6,
+          "touch": 70,
+          "confidence": "高"
+        },
+        {
+          "price": 4.81,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -1.84,
+          "held_rate": 64.9,
+          "touch": 77,
+          "confidence": "高"
+        },
+        {
+          "price": 4.75,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -3.06,
+          "held_rate": 64.6,
+          "touch": 79,
+          "confidence": "高"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 4.91,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 0.2,
+          "held_rate": 73.1,
+          "touch": 78,
+          "confidence": "高"
+        },
+        {
+          "price": 4.98,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 1.63,
+          "held_rate": 86.7,
+          "touch": 60,
+          "confidence": "高"
+        },
+        {
+          "price": 5.04,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 2.86,
+          "held_rate": 83.3,
+          "touch": 54,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 43,
+        "level": "观望",
+        "summary": "距支撑0.41%、压力0.2%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 4.91,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 0.2,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 96,
+          "advice": "接近压力4.91（历史守住率73.1%），关注突破或减仓",
+          "held_rate": 73.1,
+          "confidence": "高"
+        },
+        {
+          "price": 4.88,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "强",
+          "distance_pct": 0.41,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 91,
+          "advice": "接近支撑4.88（历史守住率58.6%/高），关注反弹信号",
+          "held_rate": 58.6,
+          "confidence": "高"
+        },
+        {
+          "price": 4.98,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 1.63,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 67,
+          "advice": "向压力4.98靠近（守住率86.7%），关注减仓时机",
+          "held_rate": 86.7,
+          "confidence": "高"
+        },
+        {
+          "price": 4.81,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 1.84,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 63,
+          "advice": "向支撑4.81靠近（守住率64.9%），准备观察入场时机",
+          "held_rate": 64.9,
+          "confidence": "高"
+        },
+        {
+          "price": 5.04,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 2.86,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 42,
+          "advice": "向压力5.04靠近（守住率83.3%），关注减仓时机",
+          "held_rate": 83.3,
+          "confidence": "高"
+        },
+        {
+          "price": 4.75,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 3.06,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 38,
+          "advice": "距支撑4.75较远（守住率64.6%），等待回调",
+          "held_rate": 64.6,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "code": "002437",
+      "name": "誉衡药业",
+      "price": 2.77,
+      "supports": [
+        {
+          "price": 2.76,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -0.36,
+          "held_rate": 72.2,
+          "touch": 18,
+          "confidence": "高"
+        },
+        {
+          "price": 2.72,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -1.81,
+          "held_rate": 37.5,
+          "touch": 16,
+          "confidence": "高"
+        },
+        {
+          "price": 2.67,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -3.61,
+          "held_rate": 38.5,
+          "touch": 26,
+          "confidence": "高"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 2.8,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 1.08,
+          "held_rate": 40.0,
+          "touch": 15,
+          "confidence": "高"
+        },
+        {
+          "price": 2.84,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 2.53,
+          "held_rate": 40.7,
+          "touch": 27,
+          "confidence": "高"
+        },
+        {
+          "price": 2.9,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 4.69,
+          "held_rate": 52.5,
+          "touch": 40,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 61,
+        "level": "观望",
+        "summary": "距支撑0.36%、压力1.08%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 2.76,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 0.36,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 92,
+          "advice": "接近支撑2.76（历史守住率72.2%/高），关注反弹信号",
+          "held_rate": 72.2,
+          "confidence": "高"
+        },
+        {
+          "price": 2.8,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 1.08,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 78,
+          "advice": "向压力2.8靠近（守住率40.0%），关注减仓时机",
+          "held_rate": 40.0,
+          "confidence": "高"
+        },
+        {
+          "price": 2.72,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 1.81,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 63,
+          "advice": "向支撑2.72靠近（守住率37.5%），准备观察入场时机",
+          "held_rate": 37.5,
+          "confidence": "高"
+        },
+        {
+          "price": 2.84,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 2.53,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 49,
+          "advice": "向压力2.84靠近（守住率40.7%），关注减仓时机",
+          "held_rate": 40.7,
+          "confidence": "高"
+        },
+        {
+          "price": 2.67,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 3.61,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 27,
+          "advice": "距支撑2.67较远（守住率38.5%），等待回调",
+          "held_rate": 38.5,
+          "confidence": "高"
+        },
+        {
+          "price": 2.9,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 4.69,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 6,
+          "advice": "距压力2.9较远（守住率52.5%），持仓观察",
+          "held_rate": 52.5,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "code": "001289",
+      "name": "龙源电力",
+      "price": 14.16,
+      "supports": [
+        {
+          "price": 14.14,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -0.14,
+          "held_rate": 56.2,
+          "touch": 16,
+          "confidence": "高"
+        },
+        {
+          "price": 13.84,
+          "strength": "中",
+          "sources": [
+            "筹码密集",
+            "前低"
+          ],
+          "volume": 335354,
+          "distance_pct": -2.26,
+          "zone": {
+            "low": 13.7,
+            "high": 13.98,
+            "strength": 0.4185
+          },
+          "held_rate": 80.0,
+          "touch": 5,
+          "confidence": "中"
+        },
+        {
+          "price": 13.38,
+          "strength": "强",
+          "sources": [
+            "20日低点",
+            "60日低点",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -5.51,
+          "held_rate": 100.0,
+          "touch": 7,
+          "confidence": "中"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 14.21,
+          "strength": "强",
+          "sources": [
+            "前低",
+            "筹码密集",
+            "前高"
+          ],
+          "volume": 532644,
+          "distance_pct": 0.35,
+          "zone": {
+            "low": 14.18,
+            "high": 14.45,
+            "strength": 0.5241
+          },
+          "held_rate": 80.0,
+          "touch": 15,
+          "confidence": "高"
+        },
+        {
+          "price": 14.54,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 2.68,
+          "held_rate": 54.2,
+          "touch": 24,
+          "confidence": "高"
+        },
+        {
+          "price": 14.75,
+          "strength": "强",
+          "sources": [
+            "20日高点",
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 4.17,
+          "held_rate": 84.2,
+          "touch": 19,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 56,
+        "level": "观望",
+        "summary": "距支撑0.14%、压力0.35%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 14.14,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 0.14,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 97,
+          "advice": "接近支撑14.14（历史守住率56.2%/高），关注反弹信号",
+          "held_rate": 56.2,
+          "confidence": "高"
+        },
+        {
+          "price": 14.21,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "强",
+          "distance_pct": 0.35,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 93,
+          "advice": "接近压力14.21（历史守住率80.0%），关注突破或减仓",
+          "held_rate": 80.0,
+          "confidence": "高"
+        },
+        {
+          "price": 13.84,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 2.26,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 54,
+          "advice": "向支撑13.84靠近（守住率80.0%），准备观察入场时机",
+          "held_rate": 80.0,
+          "confidence": "中"
+        },
+        {
+          "price": 14.54,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 2.68,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 46,
+          "advice": "向压力14.54靠近（守住率54.2%），关注减仓时机",
+          "held_rate": 54.2,
+          "confidence": "高"
+        },
+        {
+          "price": 14.75,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "强",
+          "distance_pct": 4.17,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 16,
+          "advice": "距压力14.75较远（守住率84.2%），持仓观察",
+          "held_rate": 84.2,
+          "confidence": "高"
+        },
+        {
+          "price": 13.38,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "强",
+          "distance_pct": 5.51,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距支撑13.38较远（守住率100.0%），等待回调",
+          "held_rate": 100.0,
           "confidence": "中"
         }
       ]
@@ -1038,8 +1053,32 @@
     {
       "code": "000657",
       "name": "中钨高新",
-      "price": 34.98,
+      "price": 37.42,
       "supports": [
+        {
+          "price": 37.28,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -0.37,
+          "held_rate": 80.0,
+          "touch": 5,
+          "confidence": "中"
+        },
+        {
+          "price": 35.3,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -5.67,
+          "held_rate": 55.6,
+          "touch": 9,
+          "confidence": "中"
+        },
         {
           "price": 32.06,
           "strength": "强",
@@ -1050,61 +1089,13 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -8.35,
+          "distance_pct": -14.32,
           "held_rate": 100.0,
           "touch": 5,
           "confidence": "中"
-        },
-        {
-          "price": 27.34,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -21.84,
-          "held_rate": 100.0,
-          "touch": 4,
-          "confidence": "中"
-        },
-        {
-          "price": 26.64,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -23.84,
-          "held_rate": 100.0,
-          "touch": 1,
-          "confidence": "低"
         }
       ],
       "resistances": [
-        {
-          "price": 35.3,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 0.91,
-          "held_rate": 40.0,
-          "touch": 5,
-          "confidence": "中"
-        },
-        {
-          "price": 37.28,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 6.58,
-          "held_rate": 16.7,
-          "touch": 6,
-          "confidence": "中"
-        },
         {
           "price": 38.58,
           "strength": "弱",
@@ -1112,42 +1103,110 @@
             "前低"
           ],
           "volume": 0,
-          "distance_pct": 10.29,
+          "distance_pct": 3.1,
           "held_rate": 16.7,
           "touch": 6,
+          "confidence": "中"
+        },
+        {
+          "price": 39.3,
+          "strength": "弱",
+          "sources": [
+            "筹码密集"
+          ],
+          "volume": 19136338,
+          "distance_pct": 5.02,
+          "zone": {
+            "low": 34.58,
+            "high": 42.77,
+            "strength": 1.0
+          },
+          "held_rate": 25.0,
+          "touch": 8,
+          "confidence": "中"
+        },
+        {
+          "price": 41.28,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 10.32,
+          "held_rate": 85.7,
+          "touch": 7,
           "confidence": "中"
         }
       ],
       "risk": {
-        "score": 48,
-        "level": "观望",
-        "summary": "距支撑8.35%、压力0.91%，攻守均衡"
+        "score": 75,
+        "level": "可关注",
+        "summary": "距支撑0.37%、压力3.1%，支撑守住率100.0%"
       },
       "alerts": [
         {
-          "price": 35.3,
-          "side": "resistances",
-          "kind": "压力",
+          "price": 37.28,
+          "side": "supports",
+          "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 0.91,
+          "distance_pct": 0.37,
           "alert_level": "danger",
           "alert_text": "⚡ 即将触及",
-          "progress": 81,
-          "advice": "接近压力35.3（历史守住率40.0%），关注突破或减仓",
-          "held_rate": 40.0,
+          "progress": 92,
+          "advice": "接近支撑37.28（历史守住率80.0%/中），关注反弹信号",
+          "held_rate": 80.0,
           "confidence": "中"
         },
         {
-          "price": 37.28,
+          "price": 38.58,
           "side": "resistances",
           "kind": "压力",
           "strength": "弱",
-          "distance_pct": 6.58,
+          "distance_pct": 3.1,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 38,
+          "advice": "距压力38.58较远（守住率16.7%），持仓观察",
+          "held_rate": 16.7,
+          "confidence": "中"
+        },
+        {
+          "price": 39.3,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 5.02,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
-          "advice": "距压力37.28较远（守住率16.7%），持仓观察",
-          "held_rate": 16.7,
+          "advice": "距压力39.3较远（守住率25.0%），持仓观察",
+          "held_rate": 25.0,
+          "confidence": "中"
+        },
+        {
+          "price": 35.3,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 5.67,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距支撑35.3较远（守住率55.6%），等待回调",
+          "held_rate": 55.6,
+          "confidence": "中"
+        },
+        {
+          "price": 41.28,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 10.32,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距压力41.28较远（守住率85.7%），持仓观察",
+          "held_rate": 85.7,
           "confidence": "中"
         },
         {
@@ -1155,60 +1214,52 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "强",
-          "distance_pct": 8.35,
+          "distance_pct": 14.32,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
           "advice": "距支撑32.06较远（守住率100.0%），等待回调",
           "held_rate": 100.0,
           "confidence": "中"
-        },
-        {
-          "price": 38.58,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 10.29,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距压力38.58较远（守住率16.7%），持仓观察",
-          "held_rate": 16.7,
-          "confidence": "中"
-        },
-        {
-          "price": 27.34,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 21.84,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑27.34较远（守住率100.0%），等待回调",
-          "held_rate": 100.0,
-          "confidence": "中"
-        },
-        {
-          "price": 26.64,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 23.84,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 0,
-          "advice": "距支撑26.64较远（守住率100.0%），等待回调",
-          "held_rate": 100.0,
-          "confidence": "低"
         }
       ]
     },
     {
       "code": "688036",
       "name": "传音控股",
-      "price": 55.43,
+      "price": 57.6,
       "supports": [
+        {
+          "price": 57.5,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -0.17,
+          "held_rate": 64.0,
+          "touch": 25,
+          "confidence": "高"
+        },
+        {
+          "price": 56.22,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "筹码密集"
+          ],
+          "volume": 495589302,
+          "distance_pct": -2.4,
+          "zone": {
+            "low": 54.07,
+            "high": 60.68,
+            "strength": 1.0
+          },
+          "held_rate": 53.2,
+          "touch": 47,
+          "confidence": "高"
+        },
         {
           "price": 55.37,
           "strength": "中",
@@ -1217,163 +1268,134 @@
             "20日低点"
           ],
           "volume": 0,
-          "distance_pct": -0.11,
-          "held_rate": 57.9,
-          "touch": 38,
-          "confidence": "高"
-        },
-        {
-          "price": 54.32,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -2.0,
-          "held_rate": 69.2,
-          "touch": 26,
-          "confidence": "高"
-        },
-        {
-          "price": 53.1,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -4.2,
-          "held_rate": 76.2,
-          "touch": 21,
+          "distance_pct": -3.87,
+          "held_rate": 59.0,
+          "touch": 39,
           "confidence": "高"
         }
       ],
       "resistances": [
         {
-          "price": 56.05,
-          "strength": "中",
+          "price": 57.75,
+          "strength": "弱",
           "sources": [
-            "筹码密集",
-            "前高"
+            "前低"
           ],
-          "volume": 497306298,
-          "distance_pct": 1.12,
-          "zone": {
-            "low": 54.07,
-            "high": 60.68,
-            "strength": 1.0
-          },
-          "held_rate": 47.5,
-          "touch": 40,
+          "volume": 0,
+          "distance_pct": 0.26,
+          "held_rate": 57.7,
+          "touch": 26,
           "confidence": "高"
         },
         {
-          "price": 56.99,
+          "price": 58.7,
           "strength": "中",
           "sources": [
             "前高",
             "前低"
           ],
           "volume": 0,
-          "distance_pct": 2.81,
-          "held_rate": 57.8,
-          "touch": 45,
+          "distance_pct": 1.91,
+          "held_rate": 70.0,
+          "touch": 20,
           "confidence": "高"
         },
         {
-          "price": 57.75,
-          "strength": "弱",
+          "price": 59.46,
+          "strength": "中",
           "sources": [
+            "前高",
             "前低"
           ],
           "volume": 0,
-          "distance_pct": 4.19,
-          "held_rate": 57.7,
-          "touch": 26,
+          "distance_pct": 3.23,
+          "held_rate": 55.6,
+          "touch": 27,
           "confidence": "高"
         }
       ],
       "risk": {
-        "score": 63,
+        "score": 49,
         "level": "观望",
-        "summary": "距支撑0.11%、压力1.12%，攻守均衡"
+        "summary": "距支撑0.17%、压力0.26%，攻守均衡"
       },
       "alerts": [
+        {
+          "price": 57.5,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 0.17,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 96,
+          "advice": "接近支撑57.5（历史守住率64.0%/高），关注反弹信号",
+          "held_rate": 64.0,
+          "confidence": "高"
+        },
+        {
+          "price": 57.75,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 0.26,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 94,
+          "advice": "接近压力57.75（历史守住率57.7%），关注突破或减仓",
+          "held_rate": 57.7,
+          "confidence": "高"
+        },
+        {
+          "price": 58.7,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 1.91,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 61,
+          "advice": "向压力58.7靠近（守住率70.0%），关注减仓时机",
+          "held_rate": 70.0,
+          "confidence": "高"
+        },
+        {
+          "price": 56.22,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 2.4,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 52,
+          "advice": "向支撑56.22靠近（守住率53.2%），准备观察入场时机",
+          "held_rate": 53.2,
+          "confidence": "高"
+        },
+        {
+          "price": 59.46,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 3.23,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 35,
+          "advice": "距压力59.46较远（守住率55.6%），持仓观察",
+          "held_rate": 55.6,
+          "confidence": "高"
+        },
         {
           "price": 55.37,
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 0.11,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 97,
-          "advice": "接近支撑55.37（历史守住率57.9%/高），关注反弹信号",
-          "held_rate": 57.9,
-          "confidence": "高"
-        },
-        {
-          "price": 56.05,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 1.12,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 77,
-          "advice": "向压力56.05靠近（守住率47.5%），关注减仓时机",
-          "held_rate": 47.5,
-          "confidence": "高"
-        },
-        {
-          "price": 54.32,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 2.0,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 60,
-          "advice": "向支撑54.32靠近（守住率69.2%），准备观察入场时机",
-          "held_rate": 69.2,
-          "confidence": "高"
-        },
-        {
-          "price": 56.99,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 2.81,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 43,
-          "advice": "向压力56.99靠近（守住率57.8%），关注减仓时机",
-          "held_rate": 57.8,
-          "confidence": "高"
-        },
-        {
-          "price": 57.75,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 4.19,
+          "distance_pct": 3.87,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 16,
-          "advice": "距压力57.75较远（守住率57.7%），持仓观察",
-          "held_rate": 57.7,
-          "confidence": "高"
-        },
-        {
-          "price": 53.1,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 4.2,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 15,
-          "advice": "距支撑53.1较远（守住率76.2%），等待回调",
-          "held_rate": 76.2,
+          "progress": 22,
+          "advice": "距支撑55.37较远（守住率59.0%），等待回调",
+          "held_rate": 59.0,
           "confidence": "高"
         }
       ]
@@ -1381,72 +1403,48 @@
     {
       "code": "001258",
       "name": "立新能源",
-      "price": 7.85,
+      "price": 8.09,
       "supports": [
         {
-          "price": 7.84,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -0.13,
-          "held_rate": 38.7,
-          "touch": 31,
-          "confidence": "高"
-        },
-        {
-          "price": 7.74,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -1.4,
-          "held_rate": 34.4,
-          "touch": 32,
-          "confidence": "高"
-        },
-        {
-          "price": 7.64,
+          "price": 8.03,
           "strength": "弱",
           "sources": [
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -2.68,
-          "held_rate": 72.7,
-          "touch": 33,
-          "confidence": "高"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 7.88,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 0.38,
-          "held_rate": 61.5,
+          "distance_pct": -0.74,
+          "held_rate": 57.7,
           "touch": 26,
           "confidence": "高"
         },
         {
-          "price": 7.98,
-          "strength": "弱",
+          "price": 7.92,
+          "strength": "中",
           "sources": [
+            "前低",
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 1.66,
-          "held_rate": 55.6,
-          "touch": 27,
+          "distance_pct": -2.1,
+          "held_rate": 44.8,
+          "touch": 29,
           "confidence": "高"
         },
+        {
+          "price": 7.8,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -3.58,
+          "held_rate": 37.5,
+          "touch": 32,
+          "confidence": "高"
+        }
+      ],
+      "resistances": [
         {
           "price": 8.27,
           "strength": "强",
@@ -1455,87 +1453,72 @@
             "前高",
             "前低"
           ],
-          "volume": 10899817,
-          "distance_pct": 5.35,
+          "volume": 11113354,
+          "distance_pct": 2.22,
           "zone": {
             "low": 7.89,
             "high": 8.65,
-            "strength": 0.8867
+            "strength": 0.8912
           },
           "held_rate": 78.1,
           "touch": 32,
           "confidence": "高"
+        },
+        {
+          "price": 8.5,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 5.07,
+          "held_rate": 56.2,
+          "touch": 16,
+          "confidence": "高"
+        },
+        {
+          "price": 8.75,
+          "strength": "弱",
+          "sources": [
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 8.16,
+          "held_rate": 75.0,
+          "touch": 12,
+          "confidence": "高"
         }
       ],
       "risk": {
-        "score": 51,
+        "score": 57,
         "level": "观望",
-        "summary": "距支撑0.13%、压力0.38%，攻守均衡"
+        "summary": "距支撑0.74%、压力2.22%，攻守均衡"
       },
       "alerts": [
         {
-          "price": 7.84,
+          "price": 8.03,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 0.74,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 85,
+          "advice": "接近支撑8.03（历史守住率57.7%/高），关注反弹信号",
+          "held_rate": 57.7,
+          "confidence": "高"
+        },
+        {
+          "price": 7.92,
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 0.13,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 97,
-          "advice": "接近支撑7.84（历史守住率38.7%/高），关注反弹信号",
-          "held_rate": 38.7,
-          "confidence": "高"
-        },
-        {
-          "price": 7.88,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 0.38,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 92,
-          "advice": "接近压力7.88（历史守住率61.5%），关注突破或减仓",
-          "held_rate": 61.5,
-          "confidence": "高"
-        },
-        {
-          "price": 7.74,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 1.4,
+          "distance_pct": 2.1,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
-          "progress": 72,
-          "advice": "向支撑7.74靠近（守住率34.4%），准备观察入场时机",
-          "held_rate": 34.4,
-          "confidence": "高"
-        },
-        {
-          "price": 7.98,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 1.66,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 66,
-          "advice": "向压力7.98靠近（守住率55.6%），关注减仓时机",
-          "held_rate": 55.6,
-          "confidence": "高"
-        },
-        {
-          "price": 7.64,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 2.68,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 46,
-          "advice": "向支撑7.64靠近（守住率72.7%），准备观察入场时机",
-          "held_rate": 72.7,
+          "progress": 57,
+          "advice": "向支撑7.92靠近（守住率44.8%），准备观察入场时机",
+          "held_rate": 44.8,
           "confidence": "高"
         },
         {
@@ -1543,192 +1526,51 @@
           "side": "resistances",
           "kind": "压力",
           "strength": "强",
-          "distance_pct": 5.35,
+          "distance_pct": 2.22,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 55,
+          "advice": "向压力8.27靠近（守住率78.1%），关注减仓时机",
+          "held_rate": 78.1,
+          "confidence": "高"
+        },
+        {
+          "price": 7.8,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 3.58,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 28,
+          "advice": "距支撑7.8较远（守住率37.5%），等待回调",
+          "held_rate": 37.5,
+          "confidence": "高"
+        },
+        {
+          "price": 8.5,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 5.07,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
-          "advice": "距压力8.27较远（守住率78.1%），持仓观察",
-          "held_rate": 78.1,
-          "confidence": "高"
-        }
-      ]
-    },
-    {
-      "code": "001965",
-      "name": "招商公路",
-      "price": 10.94,
-      "supports": [
-        {
-          "price": 10.85,
-          "strength": "强",
-          "sources": [
-            "前低",
-            "前高",
-            "筹码密集"
-          ],
-          "volume": 2842298,
-          "distance_pct": -0.82,
-          "zone": {
-            "low": 10.59,
-            "high": 10.89,
-            "strength": 0.5172
-          },
-          "held_rate": 92.3,
-          "touch": 52,
+          "advice": "距压力8.5较远（守住率56.2%），持仓观察",
+          "held_rate": 56.2,
           "confidence": "高"
         },
         {
-          "price": 10.7,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": -2.19,
-          "held_rate": 72.5,
-          "touch": 51,
-          "confidence": "高"
-        },
-        {
-          "price": 10.57,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -3.38,
-          "held_rate": 66.7,
-          "touch": 33,
-          "confidence": "高"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 11.0,
-          "strength": "强",
-          "sources": [
-            "前高",
-            "前低",
-            "20日高点",
-            "60日高点"
-          ],
-          "volume": 0,
-          "distance_pct": 0.55,
-          "held_rate": 69.6,
-          "touch": 46,
-          "confidence": "高"
-        },
-        {
-          "price": 11.14,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 1.83,
-          "held_rate": 60.4,
-          "touch": 48,
-          "confidence": "高"
-        },
-        {
-          "price": 11.28,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 3.11,
-          "held_rate": 53.5,
-          "touch": 43,
-          "confidence": "高"
-        }
-      ],
-      "risk": {
-        "score": 54,
-        "level": "观望",
-        "summary": "距支撑0.82%、压力0.55%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 11.0,
+          "price": 8.75,
           "side": "resistances",
           "kind": "压力",
-          "strength": "强",
-          "distance_pct": 0.55,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 89,
-          "advice": "接近压力11.0（历史守住率69.6%），关注突破或减仓",
-          "held_rate": 69.6,
-          "confidence": "高"
-        },
-        {
-          "price": 10.85,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 0.82,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 83,
-          "advice": "接近支撑10.85（历史守住率92.3%/高），关注反弹信号",
-          "held_rate": 92.3,
-          "confidence": "高"
-        },
-        {
-          "price": 11.14,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 1.83,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 63,
-          "advice": "向压力11.14靠近（守住率60.4%），关注减仓时机",
-          "held_rate": 60.4,
-          "confidence": "高"
-        },
-        {
-          "price": 10.7,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 2.19,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 56,
-          "advice": "向支撑10.7靠近（守住率72.5%），准备观察入场时机",
-          "held_rate": 72.5,
-          "confidence": "高"
-        },
-        {
-          "price": 11.28,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 3.11,
+          "strength": "弱",
+          "distance_pct": 8.16,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 37,
-          "advice": "距压力11.28较远（守住率53.5%），持仓观察",
-          "held_rate": 53.5,
-          "confidence": "高"
-        },
-        {
-          "price": 10.57,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 3.38,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 32,
-          "advice": "距支撑10.57较远（守住率66.7%），等待回调",
-          "held_rate": 66.7,
+          "progress": 0,
+          "advice": "距压力8.75较远（守住率75.0%），持仓观察",
+          "held_rate": 75.0,
           "confidence": "高"
         }
       ]
@@ -1736,7 +1578,7 @@
     {
       "code": "600012",
       "name": "皖通高速",
-      "price": 17.87,
+      "price": 17.71,
       "supports": [
         {
           "price": 17.65,
@@ -1744,8 +1586,8 @@
           "sources": [
             "筹码密集"
           ],
-          "volume": 2796196,
-          "distance_pct": -1.23,
+          "volume": 2866273,
+          "distance_pct": -0.34,
           "zone": {
             "low": 17.27,
             "high": 18.03,
@@ -1763,9 +1605,9 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -2.63,
-          "held_rate": 86.2,
-          "touch": 29,
+          "distance_pct": -1.75,
+          "held_rate": 86.7,
+          "touch": 30,
           "confidence": "高"
         },
         {
@@ -1777,9 +1619,9 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -4.03,
-          "held_rate": 85.7,
-          "touch": 21,
+          "distance_pct": -3.16,
+          "held_rate": 86.4,
+          "touch": 22,
           "confidence": "高"
         }
       ],
@@ -1791,9 +1633,9 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 1.34,
+          "distance_pct": 2.26,
           "held_rate": 100.0,
-          "touch": 15,
+          "touch": 16,
           "confidence": "高"
         },
         {
@@ -1805,7 +1647,7 @@
             "60日高点"
           ],
           "volume": 0,
-          "distance_pct": 4.31,
+          "distance_pct": 5.25,
           "held_rate": 100.0,
           "touch": 4,
           "confidence": "中"
@@ -1817,16 +1659,16 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 5.82,
+          "distance_pct": 6.78,
           "held_rate": 100.0,
           "touch": 1,
           "confidence": "低"
         }
       ],
       "risk": {
-        "score": 47,
+        "score": 62,
         "level": "观望",
-        "summary": "距支撑1.23%、压力1.34%，攻守均衡"
+        "summary": "距支撑0.34%、压力2.26%，攻守均衡"
       },
       "alerts": [
         {
@@ -1834,25 +1676,12 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 1.23,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 75,
-          "advice": "向支撑17.65靠近（守住率72.7%），准备观察入场时机",
+          "distance_pct": 0.34,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 93,
+          "advice": "接近支撑17.65（历史守住率72.7%/高），关注反弹信号",
           "held_rate": 72.7,
-          "confidence": "高"
-        },
-        {
-          "price": 18.11,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 1.34,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 73,
-          "advice": "向压力18.11靠近（守住率100.0%），关注减仓时机",
-          "held_rate": 100.0,
           "confidence": "高"
         },
         {
@@ -1860,12 +1689,25 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 2.63,
+          "distance_pct": 1.75,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
-          "progress": 47,
-          "advice": "向支撑17.4靠近（守住率86.2%），准备观察入场时机",
-          "held_rate": 86.2,
+          "progress": 65,
+          "advice": "向支撑17.4靠近（守住率86.7%），准备观察入场时机",
+          "held_rate": 86.7,
+          "confidence": "高"
+        },
+        {
+          "price": 18.11,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 2.26,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 54,
+          "advice": "向压力18.11靠近（守住率100.0%），关注减仓时机",
+          "held_rate": 100.0,
           "confidence": "高"
         },
         {
@@ -1873,12 +1715,12 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "强",
-          "distance_pct": 4.03,
+          "distance_pct": 3.16,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 19,
-          "advice": "距支撑17.15较远（守住率85.7%），等待回调",
-          "held_rate": 85.7,
+          "progress": 36,
+          "advice": "距支撑17.15较远（守住率86.4%），等待回调",
+          "held_rate": 86.4,
           "confidence": "高"
         },
         {
@@ -1886,10 +1728,10 @@
           "side": "resistances",
           "kind": "压力",
           "strength": "强",
-          "distance_pct": 4.31,
+          "distance_pct": 5.25,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 13,
+          "progress": 0,
           "advice": "距压力18.64较远（守住率100.0%），持仓观察",
           "held_rate": 100.0,
           "confidence": "中"
@@ -1899,7 +1741,7 @@
           "side": "resistances",
           "kind": "压力",
           "strength": "弱",
-          "distance_pct": 5.82,
+          "distance_pct": 6.78,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
@@ -1910,44 +1752,211 @@
       ]
     },
     {
-      "code": "600011",
-      "name": "华能国际",
-      "price": 7.71,
+      "code": "001965",
+      "name": "招商公路",
+      "price": 11.04,
       "supports": [
         {
-          "price": 7.7,
+          "price": 11.03,
           "strength": "中",
           "sources": [
             "前高",
             "前低"
           ],
           "volume": 0,
-          "distance_pct": -0.13,
-          "held_rate": 54.1,
-          "touch": 37,
+          "distance_pct": -0.09,
+          "held_rate": 80.5,
+          "touch": 41,
           "confidence": "高"
         },
         {
-          "price": 7.6,
+          "price": 10.85,
           "strength": "强",
           "sources": [
             "前低",
             "前高",
             "筹码密集"
           ],
-          "volume": 35125596,
-          "distance_pct": -1.43,
+          "volume": 3212223,
+          "distance_pct": -1.72,
+          "zone": {
+            "low": 10.57,
+            "high": 10.91,
+            "strength": 0.5053
+          },
+          "held_rate": 92.3,
+          "touch": 52,
+          "confidence": "高"
+        },
+        {
+          "price": 10.7,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -3.08,
+          "held_rate": 73.1,
+          "touch": 52,
+          "confidence": "高"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 11.05,
+          "strength": "强",
+          "sources": [
+            "前高",
+            "前低",
+            "20日高点",
+            "60日高点"
+          ],
+          "volume": 0,
+          "distance_pct": 0.09,
+          "held_rate": 60.9,
+          "touch": 46,
+          "confidence": "高"
+        },
+        {
+          "price": 11.19,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 1.36,
+          "held_rate": 57.1,
+          "touch": 42,
+          "confidence": "高"
+        },
+        {
+          "price": 11.37,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 2.99,
+          "held_rate": 51.4,
+          "touch": 37,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 58,
+        "level": "观望",
+        "summary": "距支撑0.09%、压力0.09%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 11.03,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 0.09,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 98,
+          "advice": "接近支撑11.03（历史守住率80.5%/高），关注反弹信号",
+          "held_rate": 80.5,
+          "confidence": "高"
+        },
+        {
+          "price": 11.05,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "强",
+          "distance_pct": 0.09,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 98,
+          "advice": "接近压力11.05（历史守住率60.9%），关注突破或减仓",
+          "held_rate": 60.9,
+          "confidence": "高"
+        },
+        {
+          "price": 11.19,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 1.36,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 72,
+          "advice": "向压力11.19靠近（守住率57.1%），关注减仓时机",
+          "held_rate": 57.1,
+          "confidence": "高"
+        },
+        {
+          "price": 10.85,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "强",
+          "distance_pct": 1.72,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 65,
+          "advice": "向支撑10.85靠近（守住率92.3%），准备观察入场时机",
+          "held_rate": 92.3,
+          "confidence": "高"
+        },
+        {
+          "price": 11.37,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 2.99,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 40,
+          "advice": "向压力11.37靠近（守住率51.4%），关注减仓时机",
+          "held_rate": 51.4,
+          "confidence": "高"
+        },
+        {
+          "price": 10.7,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 3.08,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 38,
+          "advice": "距支撑10.7较远（守住率73.1%），等待回调",
+          "held_rate": 73.1,
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "code": "600011",
+      "name": "华能国际",
+      "price": 7.64,
+      "supports": [
+        {
+          "price": 7.63,
+          "strength": "强",
+          "sources": [
+            "前高",
+            "前低",
+            "筹码密集"
+          ],
+          "volume": 35902448,
+          "distance_pct": -0.13,
           "zone": {
             "low": 7.28,
             "high": 7.68,
             "strength": 1.0
           },
-          "held_rate": 58.1,
-          "touch": 43,
+          "held_rate": 65.7,
+          "touch": 35,
           "confidence": "高"
         },
         {
-          "price": 7.5,
+          "price": 7.52,
           "strength": "强",
           "sources": [
             "前高",
@@ -1955,15 +1964,28 @@
             "20日低点"
           ],
           "volume": 0,
-          "distance_pct": -2.72,
-          "held_rate": 54.0,
-          "touch": 50,
+          "distance_pct": -1.57,
+          "held_rate": 55.8,
+          "touch": 52,
+          "confidence": "高"
+        },
+        {
+          "price": 7.4,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -3.14,
+          "held_rate": 68.8,
+          "touch": 48,
           "confidence": "高"
         }
       ],
       "resistances": [
         {
-          "price": 7.73,
+          "price": 7.66,
           "strength": "中",
           "sources": [
             "前高",
@@ -1971,58 +1993,57 @@
           ],
           "volume": 0,
           "distance_pct": 0.26,
-          "held_rate": 84.8,
-          "touch": 33,
+          "held_rate": 73.7,
+          "touch": 38,
           "confidence": "高"
         },
         {
-          "price": 7.85,
+          "price": 7.78,
           "strength": "中",
           "sources": [
             "前高",
             "前低"
           ],
           "volume": 0,
-          "distance_pct": 1.82,
-          "held_rate": 71.4,
-          "touch": 35,
+          "distance_pct": 1.83,
+          "held_rate": 78.8,
+          "touch": 33,
           "confidence": "高"
         },
         {
-          "price": 7.95,
-          "strength": "中",
+          "price": 7.88,
+          "strength": "弱",
           "sources": [
-            "前低",
-            "前高"
+            "前低"
           ],
           "volume": 0,
-          "distance_pct": 3.11,
-          "held_rate": 70.8,
-          "touch": 24,
+          "distance_pct": 3.14,
+          "held_rate": 72.4,
+          "touch": 29,
           "confidence": "高"
         }
       ],
       "risk": {
-        "score": 44,
+        "score": 49,
         "level": "观望",
         "summary": "距支撑0.13%、压力0.26%，攻守均衡"
       },
       "alerts": [
         {
-          "price": 7.7,
+          "price": 7.63,
           "side": "supports",
           "kind": "支撑",
-          "strength": "中",
+          "strength": "强",
           "distance_pct": 0.13,
           "alert_level": "danger",
           "alert_text": "⚡ 即将触及",
           "progress": 97,
-          "advice": "接近支撑7.7（历史守住率54.1%/高），关注反弹信号",
-          "held_rate": 54.1,
+          "advice": "接近支撑7.63（历史守住率65.7%/高），关注反弹信号",
+          "held_rate": 65.7,
           "confidence": "高"
         },
         {
-          "price": 7.73,
+          "price": 7.66,
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
@@ -2030,60 +2051,60 @@
           "alert_level": "danger",
           "alert_text": "⚡ 即将触及",
           "progress": 94,
-          "advice": "接近压力7.73（历史守住率84.8%），关注突破或减仓",
-          "held_rate": 84.8,
+          "advice": "接近压力7.66（历史守住率73.7%），关注突破或减仓",
+          "held_rate": 73.7,
           "confidence": "高"
         },
         {
-          "price": 7.6,
+          "price": 7.52,
           "side": "supports",
           "kind": "支撑",
           "strength": "强",
-          "distance_pct": 1.43,
+          "distance_pct": 1.57,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
-          "progress": 71,
-          "advice": "向支撑7.6靠近（守住率58.1%），准备观察入场时机",
-          "held_rate": 58.1,
+          "progress": 68,
+          "advice": "向支撑7.52靠近（守住率55.8%），准备观察入场时机",
+          "held_rate": 55.8,
           "confidence": "高"
         },
         {
-          "price": 7.85,
+          "price": 7.78,
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
-          "distance_pct": 1.82,
+          "distance_pct": 1.83,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
           "progress": 63,
-          "advice": "向压力7.85靠近（守住率71.4%），关注减仓时机",
-          "held_rate": 71.4,
+          "advice": "向压力7.78靠近（守住率78.8%），关注减仓时机",
+          "held_rate": 78.8,
           "confidence": "高"
         },
         {
-          "price": 7.5,
+          "price": 7.4,
           "side": "supports",
           "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 2.72,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 45,
-          "advice": "向支撑7.5靠近（守住率54.0%），准备观察入场时机",
-          "held_rate": 54.0,
-          "confidence": "高"
-        },
-        {
-          "price": 7.95,
-          "side": "resistances",
-          "kind": "压力",
           "strength": "中",
-          "distance_pct": 3.11,
+          "distance_pct": 3.14,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 37,
-          "advice": "距压力7.95较远（守住率70.8%），持仓观察",
-          "held_rate": 70.8,
+          "advice": "距支撑7.4较远（守住率68.8%），等待回调",
+          "held_rate": 68.8,
+          "confidence": "高"
+        },
+        {
+          "price": 7.88,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 3.14,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 37,
+          "advice": "距压力7.88较远（守住率72.4%），持仓观察",
+          "held_rate": 72.4,
           "confidence": "高"
         }
       ]
@@ -2091,18 +2112,18 @@
     {
       "code": "600350",
       "name": "山东高速",
-      "price": 10.88,
+      "price": 10.78,
       "supports": [
         {
-          "price": 10.82,
+          "price": 10.73,
           "strength": "弱",
           "sources": [
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -0.55,
-          "held_rate": 71.4,
-          "touch": 35,
+          "distance_pct": -0.46,
+          "held_rate": 83.3,
+          "touch": 30,
           "confidence": "高"
         },
         {
@@ -2114,7 +2135,7 @@
             "20日低点"
           ],
           "volume": 0,
-          "distance_pct": -2.57,
+          "distance_pct": -1.67,
           "held_rate": 74.2,
           "touch": 31,
           "confidence": "高"
@@ -2127,7 +2148,7 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -4.32,
+          "distance_pct": -3.43,
           "held_rate": 60.7,
           "touch": 28,
           "confidence": "高"
@@ -2135,13 +2156,25 @@
       ],
       "resistances": [
         {
+          "price": 10.82,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 0.37,
+          "held_rate": 53.6,
+          "touch": 28,
+          "confidence": "高"
+        },
+        {
           "price": 10.95,
           "strength": "弱",
           "sources": [
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 0.64,
+          "distance_pct": 1.58,
           "held_rate": 50.0,
           "touch": 26,
           "confidence": "高"
@@ -2154,48 +2187,48 @@
             "筹码密集",
             "前低"
           ],
-          "volume": 4814086,
-          "distance_pct": 2.02,
+          "volume": 5259475,
+          "distance_pct": 2.97,
           "zone": {
-            "low": 10.75,
+            "low": 10.71,
             "high": 11.38,
             "strength": 1.0
           },
-          "held_rate": 54.5,
-          "touch": 22,
-          "confidence": "高"
-        },
-        {
-          "price": 11.3,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 3.86,
-          "held_rate": 77.3,
-          "touch": 22,
+          "held_rate": 56.5,
+          "touch": 23,
           "confidence": "高"
         }
       ],
       "risk": {
-        "score": 50,
+        "score": 56,
         "level": "观望",
-        "summary": "距支撑0.55%、压力0.64%，攻守均衡"
+        "summary": "距支撑0.46%、压力0.37%，攻守均衡"
       },
       "alerts": [
         {
           "price": 10.82,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 0.37,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 92,
+          "advice": "接近压力10.82（历史守住率53.6%），关注突破或减仓",
+          "held_rate": 53.6,
+          "confidence": "高"
+        },
+        {
+          "price": 10.73,
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 0.55,
+          "distance_pct": 0.46,
           "alert_level": "danger",
           "alert_text": "⚡ 即将触及",
-          "progress": 89,
-          "advice": "接近支撑10.82（历史守住率71.4%/高），关注反弹信号",
-          "held_rate": 71.4,
+          "progress": 90,
+          "advice": "接近支撑10.73（历史守住率83.3%/高），关注反弹信号",
+          "held_rate": 83.3,
           "confidence": "高"
         },
         {
@@ -2203,25 +2236,12 @@
           "side": "resistances",
           "kind": "压力",
           "strength": "弱",
-          "distance_pct": 0.64,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 87,
-          "advice": "接近压力10.95（历史守住率50.0%），关注突破或减仓",
-          "held_rate": 50.0,
-          "confidence": "高"
-        },
-        {
-          "price": 11.1,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "强",
-          "distance_pct": 2.02,
+          "distance_pct": 1.58,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
-          "progress": 59,
-          "advice": "向压力11.1靠近（守住率54.5%），关注减仓时机",
-          "held_rate": 54.5,
+          "progress": 68,
+          "advice": "向压力10.95靠近（守住率50.0%），关注减仓时机",
+          "held_rate": 50.0,
           "confidence": "高"
         },
         {
@@ -2229,25 +2249,25 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "强",
-          "distance_pct": 2.57,
+          "distance_pct": 1.67,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
-          "progress": 48,
+          "progress": 66,
           "advice": "向支撑10.6靠近（守住率74.2%），准备观察入场时机",
           "held_rate": 74.2,
           "confidence": "高"
         },
         {
-          "price": 11.3,
+          "price": 11.1,
           "side": "resistances",
           "kind": "压力",
-          "strength": "中",
-          "distance_pct": 3.86,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 22,
-          "advice": "距压力11.3较远（守住率77.3%），持仓观察",
-          "held_rate": 77.3,
+          "strength": "强",
+          "distance_pct": 2.97,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 40,
+          "advice": "向压力11.1靠近（守住率56.5%），关注减仓时机",
+          "held_rate": 56.5,
           "confidence": "高"
         },
         {
@@ -2255,10 +2275,10 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 4.32,
+          "distance_pct": 3.43,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 13,
+          "progress": 31,
           "advice": "距支撑10.41较远（守住率60.7%），等待回调",
           "held_rate": 60.7,
           "confidence": "高"
@@ -2268,8 +2288,20 @@
     {
       "code": "000959",
       "name": "首钢股份",
-      "price": 2.7,
+      "price": 2.74,
       "supports": [
+        {
+          "price": 2.73,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -0.36,
+          "held_rate": 60.0,
+          "touch": 10,
+          "confidence": "高"
+        },
         {
           "price": 2.67,
           "strength": "强",
@@ -2279,7 +2311,7 @@
             "60日低点"
           ],
           "volume": 0,
-          "distance_pct": -1.11,
+          "distance_pct": -2.55,
           "held_rate": 69.4,
           "touch": 36,
           "confidence": "高"
@@ -2291,53 +2323,30 @@
             "前低"
           ],
           "volume": 0,
-          "distance_pct": -2.59,
+          "distance_pct": -4.01,
           "held_rate": 89.5,
           "touch": 19,
           "confidence": "高"
-        },
-        {
-          "price": 2.58,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -4.44,
-          "held_rate": 88.9,
-          "touch": 9,
-          "confidence": "中"
         }
       ],
       "resistances": [
         {
-          "price": 2.73,
-          "strength": "中",
+          "price": 2.75,
+          "strength": "强",
           "sources": [
+            "前低",
             "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 1.11,
-          "held_rate": 88.9,
-          "touch": 27,
-          "confidence": "高"
-        },
-        {
-          "price": 2.77,
-          "strength": "弱",
-          "sources": [
             "筹码密集"
           ],
-          "volume": 4834508,
-          "distance_pct": 2.59,
+          "volume": 5140013,
+          "distance_pct": 0.36,
           "zone": {
             "low": 2.67,
-            "high": 2.88,
-            "strength": 0.9964
+            "high": 2.85,
+            "strength": 1.0
           },
-          "held_rate": 90.9,
-          "touch": 11,
+          "held_rate": 75.0,
+          "touch": 16,
           "confidence": "高"
         },
         {
@@ -2348,42 +2357,81 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 4.81,
-          "held_rate": 60.0,
-          "touch": 10,
+          "distance_pct": 3.28,
+          "held_rate": 63.6,
+          "touch": 11,
+          "confidence": "高"
+        },
+        {
+          "price": 2.88,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 5.11,
+          "held_rate": 61.5,
+          "touch": 13,
           "confidence": "高"
         }
       ],
       "risk": {
-        "score": 50,
+        "score": 54,
         "level": "观望",
-        "summary": "距支撑1.11%、压力1.11%，攻守均衡"
+        "summary": "距支撑0.36%、压力0.36%，攻守均衡"
       },
       "alerts": [
+        {
+          "price": 2.73,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 0.36,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 92,
+          "advice": "接近支撑2.73（历史守住率60.0%/高），关注反弹信号",
+          "held_rate": 60.0,
+          "confidence": "高"
+        },
+        {
+          "price": 2.75,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "强",
+          "distance_pct": 0.36,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 92,
+          "advice": "接近压力2.75（历史守住率75.0%），关注突破或减仓",
+          "held_rate": 75.0,
+          "confidence": "高"
+        },
         {
           "price": 2.67,
           "side": "supports",
           "kind": "支撑",
           "strength": "强",
-          "distance_pct": 1.11,
+          "distance_pct": 2.55,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
-          "progress": 77,
+          "progress": 49,
           "advice": "向支撑2.67靠近（守住率69.4%），准备观察入场时机",
           "held_rate": 69.4,
           "confidence": "高"
         },
         {
-          "price": 2.73,
+          "price": 2.83,
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
-          "distance_pct": 1.11,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 77,
-          "advice": "向压力2.73靠近（守住率88.9%），关注减仓时机",
-          "held_rate": 88.9,
+          "distance_pct": 3.28,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 34,
+          "advice": "距压力2.83较远（守住率63.6%），持仓观察",
+          "held_rate": 63.6,
           "confidence": "高"
         },
         {
@@ -2391,229 +2439,25 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 2.59,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 48,
-          "advice": "向支撑2.63靠近（守住率89.5%），准备观察入场时机",
+          "distance_pct": 4.01,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 19,
+          "advice": "距支撑2.63较远（守住率89.5%），等待回调",
           "held_rate": 89.5,
           "confidence": "高"
         },
         {
-          "price": 2.77,
+          "price": 2.88,
           "side": "resistances",
           "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 2.59,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 48,
-          "advice": "向压力2.77靠近（守住率90.9%），关注减仓时机",
-          "held_rate": 90.9,
-          "confidence": "高"
-        },
-        {
-          "price": 2.58,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 4.44,
+          "strength": "中",
+          "distance_pct": 5.11,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 11,
-          "advice": "距支撑2.58较远（守住率88.9%），等待回调",
-          "held_rate": 88.9,
-          "confidence": "中"
-        },
-        {
-          "price": 2.83,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 4.81,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 3,
-          "advice": "距压力2.83较远（守住率60.0%），持仓观察",
-          "held_rate": 60.0,
-          "confidence": "高"
-        }
-      ]
-    },
-    {
-      "code": "000725",
-      "name": "京东方A",
-      "price": 4.31,
-      "supports": [
-        {
-          "price": 4.29,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -0.46,
-          "held_rate": 46.4,
-          "touch": 56,
-          "confidence": "高"
-        },
-        {
-          "price": 4.23,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -1.86,
-          "held_rate": 62.1,
-          "touch": 58,
-          "confidence": "高"
-        },
-        {
-          "price": 4.17,
-          "strength": "强",
-          "sources": [
-            "前低",
-            "前高",
-            "20日低点",
-            "60日低点"
-          ],
-          "volume": 0,
-          "distance_pct": -3.25,
-          "held_rate": 62.9,
-          "touch": 70,
-          "confidence": "高"
-        }
-      ],
-      "resistances": [
-        {
-          "price": 4.32,
-          "strength": "中",
-          "sources": [
-            "前低",
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 0.23,
-          "held_rate": 82.4,
-          "touch": 51,
-          "confidence": "高"
-        },
-        {
-          "price": 4.39,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 1.86,
-          "held_rate": 63.0,
-          "touch": 46,
-          "confidence": "高"
-        },
-        {
-          "price": 4.47,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "筹码密集"
-          ],
-          "volume": 254127728,
-          "distance_pct": 3.71,
-          "zone": {
-            "low": 4.3,
-            "high": 4.69,
-            "strength": 1.0
-          },
-          "held_rate": 80.0,
-          "touch": 45,
-          "confidence": "高"
-        }
-      ],
-      "risk": {
-        "score": 43,
-        "level": "观望",
-        "summary": "距支撑0.46%、压力0.23%，攻守均衡"
-      },
-      "alerts": [
-        {
-          "price": 4.32,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 0.23,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 95,
-          "advice": "接近压力4.32（历史守住率82.4%），关注突破或减仓",
-          "held_rate": 82.4,
-          "confidence": "高"
-        },
-        {
-          "price": 4.29,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 0.46,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 90,
-          "advice": "接近支撑4.29（历史守住率46.4%/高），关注反弹信号",
-          "held_rate": 46.4,
-          "confidence": "高"
-        },
-        {
-          "price": 4.23,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 1.86,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 62,
-          "advice": "向支撑4.23靠近（守住率62.1%），准备观察入场时机",
-          "held_rate": 62.1,
-          "confidence": "高"
-        },
-        {
-          "price": 4.39,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 1.86,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 62,
-          "advice": "向压力4.39靠近（守住率63.0%），关注减仓时机",
-          "held_rate": 63.0,
-          "confidence": "高"
-        },
-        {
-          "price": 4.17,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "强",
-          "distance_pct": 3.25,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 35,
-          "advice": "距支撑4.17较远（守住率62.9%），等待回调",
-          "held_rate": 62.9,
-          "confidence": "高"
-        },
-        {
-          "price": 4.47,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 3.71,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 25,
-          "advice": "距压力4.47较远（守住率80.0%），持仓观察",
-          "held_rate": 80.0,
+          "progress": 0,
+          "advice": "距压力2.88较远（守住率61.5%），持仓观察",
+          "held_rate": 61.5,
           "confidence": "高"
         }
       ]
@@ -2621,25 +2465,25 @@
     {
       "code": "600584",
       "name": "长电科技",
-      "price": 56.86,
+      "price": 57.66,
       "supports": [
         {
-          "price": 56.1,
+          "price": 56.26,
           "strength": "中",
           "sources": [
-            "前高",
-            "筹码密集"
+            "筹码密集",
+            "前高"
           ],
-          "volume": 18054173,
-          "distance_pct": -1.34,
+          "volume": 30370338,
+          "distance_pct": -2.43,
           "zone": {
-            "low": 53.74,
-            "high": 57.66,
+            "low": 50.38,
+            "high": 59.9,
             "strength": 1.0
           },
           "held_rate": 50.0,
-          "touch": 8,
-          "confidence": "中"
+          "touch": 10,
+          "confidence": "高"
         },
         {
           "price": 54.48,
@@ -2649,26 +2493,21 @@
             "前低"
           ],
           "volume": 0,
-          "distance_pct": -4.19,
-          "held_rate": 55.6,
-          "touch": 9,
-          "confidence": "中"
+          "distance_pct": -5.52,
+          "held_rate": 60.0,
+          "touch": 10,
+          "confidence": "高"
         },
         {
-          "price": 52.9,
+          "price": 51.25,
           "strength": "弱",
           "sources": [
-            "筹码密集"
+            "前高"
           ],
-          "volume": 18270556,
-          "distance_pct": -6.96,
-          "zone": {
-            "low": 50.94,
-            "high": 54.86,
-            "strength": 0.9989
-          },
-          "held_rate": 37.5,
-          "touch": 8,
+          "volume": 0,
+          "distance_pct": -11.12,
+          "held_rate": 57.1,
+          "touch": 7,
           "confidence": "中"
         }
       ],
@@ -2680,10 +2519,10 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 1.81,
-          "held_rate": 33.3,
-          "touch": 9,
-          "confidence": "中"
+          "distance_pct": 0.4,
+          "held_rate": 30.0,
+          "touch": 10,
+          "confidence": "高"
         },
         {
           "price": 60.64,
@@ -2693,7 +2532,7 @@
             "前低"
           ],
           "volume": 0,
-          "distance_pct": 6.65,
+          "distance_pct": 5.17,
           "held_rate": 71.4,
           "touch": 7,
           "confidence": "中"
@@ -2706,63 +2545,50 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 12.03,
+          "distance_pct": 10.48,
           "held_rate": 50.0,
           "touch": 2,
           "confidence": "低"
         }
       ],
       "risk": {
-        "score": 50,
-        "level": "观望",
-        "summary": "距支撑1.34%、压力1.81%，攻守均衡"
+        "score": 31,
+        "level": "回避",
+        "summary": "上方压力0.4%较近（守住率71.4%），追高风险大"
       },
       "alerts": [
-        {
-          "price": 56.1,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "中",
-          "distance_pct": 1.34,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 73,
-          "advice": "向支撑56.1靠近（守住率50.0%），准备观察入场时机",
-          "held_rate": 50.0,
-          "confidence": "中"
-        },
         {
           "price": 57.89,
           "side": "resistances",
           "kind": "压力",
           "strength": "弱",
-          "distance_pct": 1.81,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 63,
-          "advice": "向压力57.89靠近（守住率33.3%），关注减仓时机",
-          "held_rate": 33.3,
-          "confidence": "中"
+          "distance_pct": 0.4,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 92,
+          "advice": "接近压力57.89（历史守住率30.0%），关注突破或减仓",
+          "held_rate": 30.0,
+          "confidence": "高"
         },
         {
-          "price": 54.48,
+          "price": 56.26,
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 4.19,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 16,
-          "advice": "距支撑54.48较远（守住率55.6%），等待回调",
-          "held_rate": 55.6,
-          "confidence": "中"
+          "distance_pct": 2.43,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 51,
+          "advice": "向支撑56.26靠近（守住率50.0%），准备观察入场时机",
+          "held_rate": 50.0,
+          "confidence": "高"
         },
         {
           "price": 60.64,
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
-          "distance_pct": 6.65,
+          "distance_pct": 5.17,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
@@ -2771,48 +2597,249 @@
           "confidence": "中"
         },
         {
-          "price": 52.9,
+          "price": 54.48,
           "side": "supports",
           "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 6.96,
+          "strength": "中",
+          "distance_pct": 5.52,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
-          "advice": "距支撑52.9较远（守住率37.5%），等待回调",
-          "held_rate": 37.5,
-          "confidence": "中"
+          "advice": "距支撑54.48较远（守住率60.0%），等待回调",
+          "held_rate": 60.0,
+          "confidence": "高"
         },
         {
           "price": 63.7,
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
-          "distance_pct": 12.03,
+          "distance_pct": 10.48,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
           "progress": 0,
           "advice": "距压力63.7较远（守住率50.0%），持仓观察",
           "held_rate": 50.0,
           "confidence": "低"
+        },
+        {
+          "price": 51.25,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 11.12,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距支撑51.25较远（守住率57.1%），等待回调",
+          "held_rate": 57.1,
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "price": 4.43,
+      "supports": [
+        {
+          "price": 4.42,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -0.23,
+          "held_rate": 57.5,
+          "touch": 40,
+          "confidence": "高"
+        },
+        {
+          "price": 4.36,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -1.58,
+          "held_rate": 71.7,
+          "touch": 46,
+          "confidence": "高"
+        },
+        {
+          "price": 4.29,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -3.16,
+          "held_rate": 46.4,
+          "touch": 56,
+          "confidence": "高"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 4.45,
+          "strength": "中",
+          "sources": [
+            "筹码密集",
+            "前高"
+          ],
+          "volume": 266378308,
+          "distance_pct": 0.45,
+          "zone": {
+            "low": 4.25,
+            "high": 4.69,
+            "strength": 1.0
+          },
+          "held_rate": 66.7,
+          "touch": 48,
+          "confidence": "高"
+        },
+        {
+          "price": 4.53,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 2.26,
+          "held_rate": 79.2,
+          "touch": 24,
+          "confidence": "高"
+        },
+        {
+          "price": 4.6,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": 3.84,
+          "held_rate": 90.9,
+          "touch": 11,
+          "confidence": "高"
+        }
+      ],
+      "risk": {
+        "score": 47,
+        "level": "观望",
+        "summary": "距支撑0.23%、压力0.45%，攻守均衡"
+      },
+      "alerts": [
+        {
+          "price": 4.42,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 0.23,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 95,
+          "advice": "接近支撑4.42（历史守住率57.5%/高），关注反弹信号",
+          "held_rate": 57.5,
+          "confidence": "高"
+        },
+        {
+          "price": 4.45,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 0.45,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 91,
+          "advice": "接近压力4.45（历史守住率66.7%），关注突破或减仓",
+          "held_rate": 66.7,
+          "confidence": "高"
+        },
+        {
+          "price": 4.36,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 1.58,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 68,
+          "advice": "向支撑4.36靠近（守住率71.7%），准备观察入场时机",
+          "held_rate": 71.7,
+          "confidence": "高"
+        },
+        {
+          "price": 4.53,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 2.26,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 54,
+          "advice": "向压力4.53靠近（守住率79.2%），关注减仓时机",
+          "held_rate": 79.2,
+          "confidence": "高"
+        },
+        {
+          "price": 4.29,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 3.16,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 36,
+          "advice": "距支撑4.29较远（守住率46.4%），等待回调",
+          "held_rate": 46.4,
+          "confidence": "高"
+        },
+        {
+          "price": 4.6,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 3.84,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 23,
+          "advice": "距压力4.6较远（守住率90.9%），持仓观察",
+          "held_rate": 90.9,
+          "confidence": "高"
         }
       ]
     },
     {
       "code": "002491",
       "name": "通鼎互联",
-      "price": 12.85,
+      "price": 13.32,
       "supports": [
         {
-          "price": 12.8,
+          "price": 13.19,
           "strength": "弱",
           "sources": [
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -0.39,
-          "held_rate": 100.0,
+          "distance_pct": -0.98,
+          "held_rate": 75.0,
           "touch": 4,
+          "confidence": "中"
+        },
+        {
+          "price": 12.92,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": -3.0,
+          "held_rate": 100.0,
+          "touch": 5,
           "confidence": "中"
         },
         {
@@ -2822,92 +2849,112 @@
             "前高"
           ],
           "volume": 0,
-          "distance_pct": -2.26,
+          "distance_pct": -5.71,
           "held_rate": 66.7,
           "touch": 6,
-          "confidence": "中"
-        },
-        {
-          "price": 12.36,
-          "strength": "弱",
-          "sources": [
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -3.81,
-          "held_rate": 50.0,
-          "touch": 8,
           "confidence": "中"
         }
       ],
       "resistances": [
         {
-          "price": 12.92,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 0.54,
-          "held_rate": 60.0,
-          "touch": 5,
-          "confidence": "中"
-        },
-        {
-          "price": 13.19,
-          "strength": "弱",
-          "sources": [
-            "前高"
-          ],
-          "volume": 0,
-          "distance_pct": 2.65,
-          "held_rate": 66.7,
-          "touch": 3,
-          "confidence": "低"
-        },
-        {
           "price": 13.44,
           "strength": "弱",
           "sources": [
             "前低"
           ],
           "volume": 0,
-          "distance_pct": 4.59,
+          "distance_pct": 0.9,
           "held_rate": 25.0,
           "touch": 4,
+          "confidence": "中"
+        },
+        {
+          "price": 13.73,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "筹码密集"
+          ],
+          "volume": 26092179,
+          "distance_pct": 3.08,
+          "zone": {
+            "low": 12.57,
+            "high": 15.13,
+            "strength": 0.937
+          },
+          "held_rate": 14.3,
+          "touch": 7,
+          "confidence": "中"
+        },
+        {
+          "price": 14.43,
+          "strength": "弱",
+          "sources": [
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 8.33,
+          "held_rate": 62.5,
+          "touch": 8,
           "confidence": "中"
         }
       ],
       "risk": {
-        "score": 60,
+        "score": 59,
         "level": "观望",
-        "summary": "距支撑0.39%、压力0.54%，攻守均衡"
+        "summary": "距支撑0.98%、压力0.9%，攻守均衡"
       },
       "alerts": [
         {
-          "price": 12.8,
+          "price": 13.44,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "弱",
+          "distance_pct": 0.9,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 82,
+          "advice": "接近压力13.44（历史守住率25.0%），关注突破或减仓",
+          "held_rate": 25.0,
+          "confidence": "中"
+        },
+        {
+          "price": 13.19,
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 0.39,
+          "distance_pct": 0.98,
           "alert_level": "danger",
           "alert_text": "⚡ 即将触及",
-          "progress": 92,
-          "advice": "接近支撑12.8（历史守住率100.0%/中），关注反弹信号",
-          "held_rate": 100.0,
+          "progress": 80,
+          "advice": "接近支撑13.19（历史守住率75.0%/中），关注反弹信号",
+          "held_rate": 75.0,
           "confidence": "中"
         },
         {
           "price": 12.92,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "弱",
+          "distance_pct": 3.0,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 40,
+          "advice": "向支撑12.92靠近（守住率100.0%），准备观察入场时机",
+          "held_rate": 100.0,
+          "confidence": "中"
+        },
+        {
+          "price": 13.73,
           "side": "resistances",
           "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 0.54,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 89,
-          "advice": "接近压力12.92（历史守住率60.0%），关注突破或减仓",
-          "held_rate": 60.0,
+          "strength": "中",
+          "distance_pct": 3.08,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 38,
+          "advice": "距压力13.73较远（守住率14.3%），持仓观察",
+          "held_rate": 14.3,
           "confidence": "中"
         },
         {
@@ -2915,51 +2962,25 @@
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 2.26,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 54,
-          "advice": "向支撑12.56靠近（守住率66.7%），准备观察入场时机",
+          "distance_pct": 5.71,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 0,
+          "advice": "距支撑12.56较远（守住率66.7%），等待回调",
           "held_rate": 66.7,
           "confidence": "中"
         },
         {
-          "price": 13.19,
+          "price": 14.43,
           "side": "resistances",
           "kind": "压力",
           "strength": "弱",
-          "distance_pct": 2.65,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 47,
-          "advice": "向压力13.19靠近（守住率66.7%），关注减仓时机",
-          "held_rate": 66.7,
-          "confidence": "低"
-        },
-        {
-          "price": 12.36,
-          "side": "supports",
-          "kind": "支撑",
-          "strength": "弱",
-          "distance_pct": 3.81,
+          "distance_pct": 8.33,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 23,
-          "advice": "距支撑12.36较远（守住率50.0%），等待回调",
-          "held_rate": 50.0,
-          "confidence": "中"
-        },
-        {
-          "price": 13.44,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 4.59,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 8,
-          "advice": "距压力13.44较远（守住率25.0%），持仓观察",
-          "held_rate": 25.0,
+          "progress": 0,
+          "advice": "距压力14.43较远（守住率62.5%），持仓观察",
+          "held_rate": 62.5,
           "confidence": "中"
         }
       ]
@@ -2967,169 +2988,170 @@
     {
       "code": "600721",
       "name": "百花医药",
-      "price": 7.77,
+      "price": 8.25,
       "supports": [
         {
-          "price": 7.76,
+          "price": 8.21,
+          "strength": "中",
+          "sources": [
+            "前高",
+            "前低"
+          ],
+          "volume": 0,
+          "distance_pct": -0.48,
+          "held_rate": 14.3,
+          "touch": 14,
+          "confidence": "高"
+        },
+        {
+          "price": 8.1,
           "strength": "弱",
           "sources": [
-            "前低"
+            "前高"
           ],
           "volume": 0,
-          "distance_pct": -0.13,
-          "held_rate": 30.3,
-          "touch": 33,
+          "distance_pct": -1.82,
+          "held_rate": 35.0,
+          "touch": 20,
           "confidence": "高"
         },
         {
-          "price": 7.56,
+          "price": 7.96,
           "strength": "中",
           "sources": [
             "前高",
             "前低"
           ],
           "volume": 0,
-          "distance_pct": -2.7,
-          "held_rate": 37.5,
-          "touch": 40,
-          "confidence": "高"
-        },
-        {
-          "price": 7.46,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": -3.99,
-          "held_rate": 51.4,
-          "touch": 37,
+          "distance_pct": -3.52,
+          "held_rate": 59.1,
+          "touch": 22,
           "confidence": "高"
         }
       ],
       "resistances": [
         {
-          "price": 7.83,
-          "strength": "中",
-          "sources": [
-            "前高",
-            "前低"
-          ],
-          "volume": 0,
-          "distance_pct": 0.77,
-          "held_rate": 80.0,
-          "touch": 35,
-          "confidence": "高"
-        },
-        {
-          "price": 7.94,
+          "price": 8.28,
           "strength": "中",
           "sources": [
             "前低",
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 2.19,
-          "held_rate": 81.2,
-          "touch": 32,
+          "distance_pct": 0.36,
+          "held_rate": 100.0,
+          "touch": 20,
           "confidence": "高"
         },
         {
-          "price": 8.05,
-          "strength": "弱",
+          "price": 8.43,
+          "strength": "中",
           "sources": [
+            "前低",
             "前高"
           ],
           "volume": 0,
-          "distance_pct": 3.6,
-          "held_rate": 56.2,
-          "touch": 32,
+          "distance_pct": 2.18,
+          "held_rate": 95.7,
+          "touch": 23,
+          "confidence": "高"
+        },
+        {
+          "price": 8.62,
+          "strength": "中",
+          "sources": [
+            "前低",
+            "前高"
+          ],
+          "volume": 0,
+          "distance_pct": 4.48,
+          "held_rate": 64.3,
+          "touch": 14,
           "confidence": "高"
         }
       ],
       "risk": {
-        "score": 48,
-        "level": "观望",
-        "summary": "距支撑0.13%、压力0.77%，攻守均衡"
+        "score": 39,
+        "level": "回避",
+        "summary": "上方压力0.36%较近（守住率100.0%），追高风险大"
       },
       "alerts": [
         {
-          "price": 7.76,
+          "price": 8.28,
+          "side": "resistances",
+          "kind": "压力",
+          "strength": "中",
+          "distance_pct": 0.36,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 92,
+          "advice": "接近压力8.28（历史守住率100.0%），关注突破或减仓",
+          "held_rate": 100.0,
+          "confidence": "高"
+        },
+        {
+          "price": 8.21,
+          "side": "supports",
+          "kind": "支撑",
+          "strength": "中",
+          "distance_pct": 0.48,
+          "alert_level": "danger",
+          "alert_text": "⚡ 即将触及",
+          "progress": 90,
+          "advice": "接近支撑8.21（历史守住率14.3%/高），关注反弹信号",
+          "held_rate": 14.3,
+          "confidence": "高"
+        },
+        {
+          "price": 8.1,
           "side": "supports",
           "kind": "支撑",
           "strength": "弱",
-          "distance_pct": 0.13,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 97,
-          "advice": "接近支撑7.76（历史守住率30.3%/高），关注反弹信号",
-          "held_rate": 30.3,
+          "distance_pct": 1.82,
+          "alert_level": "warning",
+          "alert_text": "🔶 正在接近",
+          "progress": 63,
+          "advice": "向支撑8.1靠近（守住率35.0%），准备观察入场时机",
+          "held_rate": 35.0,
           "confidence": "高"
         },
         {
-          "price": 7.83,
+          "price": 8.43,
           "side": "resistances",
           "kind": "压力",
           "strength": "中",
-          "distance_pct": 0.77,
-          "alert_level": "danger",
-          "alert_text": "⚡ 即将触及",
-          "progress": 84,
-          "advice": "接近压力7.83（历史守住率80.0%），关注突破或减仓",
-          "held_rate": 80.0,
-          "confidence": "高"
-        },
-        {
-          "price": 7.94,
-          "side": "resistances",
-          "kind": "压力",
-          "strength": "中",
-          "distance_pct": 2.19,
+          "distance_pct": 2.18,
           "alert_level": "warning",
           "alert_text": "🔶 正在接近",
           "progress": 56,
-          "advice": "向压力7.94靠近（守住率81.2%），关注减仓时机",
-          "held_rate": 81.2,
+          "advice": "向压力8.43靠近（守住率95.7%），关注减仓时机",
+          "held_rate": 95.7,
           "confidence": "高"
         },
         {
-          "price": 7.56,
+          "price": 7.96,
           "side": "supports",
           "kind": "支撑",
           "strength": "中",
-          "distance_pct": 2.7,
-          "alert_level": "warning",
-          "alert_text": "🔶 正在接近",
-          "progress": 46,
-          "advice": "向支撑7.56靠近（守住率37.5%），准备观察入场时机",
-          "held_rate": 37.5,
+          "distance_pct": 3.52,
+          "alert_level": "normal",
+          "alert_text": "🔹 距离较远",
+          "progress": 29,
+          "advice": "距支撑7.96较远（守住率59.1%），等待回调",
+          "held_rate": 59.1,
           "confidence": "高"
         },
         {
-          "price": 8.05,
+          "price": 8.62,
           "side": "resistances",
           "kind": "压力",
-          "strength": "弱",
-          "distance_pct": 3.6,
-          "alert_level": "normal",
-          "alert_text": "🔹 距离较远",
-          "progress": 28,
-          "advice": "距压力8.05较远（守住率56.2%），持仓观察",
-          "held_rate": 56.2,
-          "confidence": "高"
-        },
-        {
-          "price": 7.46,
-          "side": "supports",
-          "kind": "支撑",
           "strength": "中",
-          "distance_pct": 3.99,
+          "distance_pct": 4.48,
           "alert_level": "normal",
           "alert_text": "🔹 距离较远",
-          "progress": 20,
-          "advice": "距支撑7.46较远（守住率51.4%），等待回调",
-          "held_rate": 51.4,
+          "progress": 10,
+          "advice": "距压力8.62较远（守住率64.3%），持仓观察",
+          "held_rate": 64.3,
           "confidence": "高"
         }
       ]
