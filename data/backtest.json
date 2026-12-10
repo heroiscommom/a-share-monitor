@@ -1,63 +1,63 @@
 {
   "forward_days": 10,
-  "total_samples": 1194,
+  "total_samples": 1177,
   "groups": [
     {
       "label": "<45",
-      "count": 535,
-      "avg_return": 1.16,
-      "win_rate": 45.8
+      "count": 523,
+      "avg_return": 1.08,
+      "win_rate": 49.1
     },
     {
       "label": "45-55",
-      "count": 208,
-      "avg_return": 0.1,
-      "win_rate": 43.8
+      "count": 196,
+      "avg_return": 0.81,
+      "win_rate": 46.9
     },
     {
       "label": "55-65",
-      "count": 191,
-      "avg_return": 1.11,
-      "win_rate": 49.2
+      "count": 180,
+      "avg_return": 0.7,
+      "win_rate": 47.2
     },
     {
       "label": "65-75",
-      "count": 153,
-      "avg_return": 0.59,
-      "win_rate": 46.4
+      "count": 140,
+      "avg_return": 1.75,
+      "win_rate": 53.6
     },
     {
       "label": "≥75",
-      "count": 107,
-      "avg_return": 0.16,
-      "win_rate": 45.8
+      "count": 138,
+      "avg_return": 0.6,
+      "win_rate": 46.4
     }
   ],
-  "ic": 0.001,
+  "ic": -0.003,
   "per_stock": [
     {
       "code": "600664",
       "name": "哈药股份",
-      "samples": 67,
-      "avg_fwd_return": 1.03
+      "samples": 64,
+      "avg_fwd_return": 1.12
     },
     {
       "code": "001289",
       "name": "龙源电力",
-      "samples": 68,
-      "avg_fwd_return": -0.53
+      "samples": 67,
+      "avg_fwd_return": -0.49
     },
     {
       "code": "601700",
       "name": "风范股份",
-      "samples": 68,
-      "avg_fwd_return": 0.3
+      "samples": 65,
+      "avg_fwd_return": 0.7
     },
     {
       "code": "002437",
       "name": "誉衡药业",
-      "samples": 67,
-      "avg_fwd_return": 0.36
+      "samples": 65,
+      "avg_fwd_return": 0.41
     },
     {
       "code": "159582",
@@ -68,83 +68,83 @@
     {
       "code": "600667",
       "name": "太极实业",
-      "samples": 64,
-      "avg_fwd_return": 2.49
+      "samples": 61,
+      "avg_fwd_return": 2.85
     },
     {
       "code": "000657",
       "name": "中钨高新",
       "samples": 66,
-      "avg_fwd_return": 2.46
+      "avg_fwd_return": 3.22
     },
     {
       "code": "001258",
       "name": "立新能源",
-      "samples": 64,
-      "avg_fwd_return": 0.24
+      "samples": 66,
+      "avg_fwd_return": 0.11
     },
     {
       "code": "688036",
       "name": "传音控股",
       "samples": 68,
-      "avg_fwd_return": -0.27
+      "avg_fwd_return": -0.49
     },
     {
       "code": "001965",
       "name": "招商公路",
       "samples": 68,
-      "avg_fwd_return": 0.07
+      "avg_fwd_return": 0.13
     },
     {
       "code": "600012",
       "name": "皖通高速",
       "samples": 68,
-      "avg_fwd_return": 0.71
+      "avg_fwd_return": 0.74
     },
     {
       "code": "600011",
       "name": "华能国际",
-      "samples": 68,
-      "avg_fwd_return": -0.06
+      "samples": 69,
+      "avg_fwd_return": -0.11
     },
     {
       "code": "600350",
       "name": "山东高速",
-      "samples": 69,
-      "avg_fwd_return": 0.6
+      "samples": 68,
+      "avg_fwd_return": 0.75
     },
     {
       "code": "000959",
       "name": "首钢股份",
       "samples": 67,
-      "avg_fwd_return": -0.24
+      "avg_fwd_return": 0.15
     },
     {
       "code": "600584",
       "name": "长电科技",
       "samples": 68,
-      "avg_fwd_return": 1.33
+      "avg_fwd_return": 1.67
     },
     {
       "code": "000725",
       "name": "京东方A",
-      "samples": 69,
-      "avg_fwd_return": 0.43
+      "samples": 66,
+      "avg_fwd_return": 0.3
     },
     {
       "code": "002491",
       "name": "通鼎互联",
-      "samples": 63,
-      "avg_fwd_return": 2.4
+      "samples": 64,
+      "avg_fwd_return": 3.35
     },
     {
       "code": "600721",
       "name": "百花医药",
-      "samples": 66,
-      "avg_fwd_return": 1.05
+      "samples": 61,
+      "avg_fwd_return": 1.5
     }
   ],
-  "conclusion": "强势股（1.16%）跑赢超跌股（0.16%），动量有效；线性 IC=0.001",
-  "updated_at": "2026-12-09 20:13:58",
+  "conclusion": "各组收益差异不大（1.08% ~ 0.60%），评分区分度低；线性 IC=-0.003",
+  "updated_at": "2026-12-10 22:58:28",
   "methodology": "非重叠抽样(每10日1样本) · 双边成本0.25% · 剔除一字涨停买入/一字跌停卖出"
 }
