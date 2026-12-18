@@ -1,150 +1,150 @@
 {
   "forward_days": 10,
-  "total_samples": 1195,
+  "total_samples": 1208,
   "groups": [
     {
       "label": "<45",
       "count": 519,
-      "avg_return": 0.88,
-      "win_rate": 49.9
+      "avg_return": 0.87,
+      "win_rate": 51.3
     },
     {
       "label": "45-55",
-      "count": 219,
-      "avg_return": 0.57,
-      "win_rate": 47.5
+      "count": 222,
+      "avg_return": 0.93,
+      "win_rate": 49.5
     },
     {
       "label": "55-65",
-      "count": 195,
-      "avg_return": 1.65,
+      "count": 197,
+      "avg_return": 1.54,
       "win_rate": 51.8
     },
     {
       "label": "65-75",
-      "count": 152,
-      "avg_return": 0.13,
-      "win_rate": 51.3
+      "count": 151,
+      "avg_return": -0.04,
+      "win_rate": 51.0
     },
     {
       "label": "≥75",
-      "count": 110,
-      "avg_return": 0.41,
-      "win_rate": 46.4
+      "count": 119,
+      "avg_return": 0.63,
+      "win_rate": 46.2
     }
   ],
-  "ic": -0.008,
+  "ic": -0.006,
   "per_stock": [
     {
       "code": "600664",
       "name": "哈药股份",
-      "samples": 68,
-      "avg_fwd_return": 1.34
+      "samples": 69,
+      "avg_fwd_return": 1.37
     },
     {
       "code": "001289",
       "name": "龙源电力",
-      "samples": 68,
-      "avg_fwd_return": -0.46
+      "samples": 69,
+      "avg_fwd_return": -0.45
     },
     {
       "code": "601700",
       "name": "风范股份",
-      "samples": 65,
-      "avg_fwd_return": -0.36
+      "samples": 66,
+      "avg_fwd_return": -0.32
     },
     {
       "code": "002437",
       "name": "誉衡药业",
-      "samples": 66,
+      "samples": 67,
       "avg_fwd_return": 0.96
     },
     {
       "code": "159582",
       "name": "半导体ETF博时",
-      "samples": 56,
-      "avg_fwd_return": 2.71
+      "samples": 57,
+      "avg_fwd_return": 2.64
     },
     {
       "code": "600667",
       "name": "太极实业",
       "samples": 67,
-      "avg_fwd_return": 1.45
+      "avg_fwd_return": 2.3
     },
     {
       "code": "000657",
       "name": "中钨高新",
-      "samples": 66,
-      "avg_fwd_return": 2.98
+      "samples": 67,
+      "avg_fwd_return": 2.92
     },
     {
       "code": "001258",
       "name": "立新能源",
-      "samples": 66,
-      "avg_fwd_return": 0.93
+      "samples": 65,
+      "avg_fwd_return": 0.96
     },
     {
       "code": "688036",
       "name": "传音控股",
       "samples": 69,
-      "avg_fwd_return": -0.78
+      "avg_fwd_return": -0.65
     },
     {
       "code": "001965",
       "name": "招商公路",
-      "samples": 68,
-      "avg_fwd_return": 0.14
+      "samples": 69,
+      "avg_fwd_return": 0.15
     },
     {
       "code": "600012",
       "name": "皖通高速",
       "samples": 69,
-      "avg_fwd_return": 0.52
+      "avg_fwd_return": 0.57
     },
     {
       "code": "600011",
       "name": "华能国际",
-      "samples": 68,
-      "avg_fwd_return": -0.14
+      "samples": 69,
+      "avg_fwd_return": -0.17
     },
     {
       "code": "600350",
       "name": "山东高速",
-      "samples": 67,
-      "avg_fwd_return": 0.39
+      "samples": 68,
+      "avg_fwd_return": 0.35
     },
     {
       "code": "000959",
       "name": "首钢股份",
-      "samples": 68,
-      "avg_fwd_return": -0.23
+      "samples": 69,
+      "avg_fwd_return": -0.27
     },
     {
       "code": "600584",
       "name": "长电科技",
-      "samples": 65,
-      "avg_fwd_return": 2.27
+      "samples": 66,
+      "avg_fwd_return": 2.14
     },
     {
       "code": "000725",
       "name": "京东方A",
-      "samples": 68,
+      "samples": 69,
       "avg_fwd_return": 0.23
     },
     {
       "code": "002491",
       "name": "通鼎互联",
-      "samples": 65,
-      "avg_fwd_return": 3.1
+      "samples": 66,
+      "avg_fwd_return": 2.99
     },
     {
       "code": "600721",
       "name": "百花医药",
-      "samples": 66,
-      "avg_fwd_return": 0.04
+      "samples": 67,
+      "avg_fwd_return": 0.09
     }
   ],
-  "conclusion": "各组收益差异不大（0.88% ~ 0.41%），评分区分度低；线性 IC=-0.008",
-  "updated_at": "2026-12-17 21:51:15",
+  "conclusion": "各组收益差异不大（0.87% ~ 0.63%），评分区分度低；线性 IC=-0.006",
+  "updated_at": "2026-12-18 14:05:35",
   "methodology": "非重叠抽样(每10日1样本) · 双边成本0.25% · 剔除一字涨停买入/一字跌停卖出"
 }
