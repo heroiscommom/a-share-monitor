@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 15:34:43",
+  "updated_at": "2026-12-31 23:40:42",
   "market_regime": {
     "regime": "震荡",
     "mom20": -1.8,
@@ -7,6 +7,61 @@
     "desc": "沪深300 20日涨跌 -1.8%，波动 0.6% → 震荡市"
   },
   "stocks": [
+    {
+      "code": "600664",
+      "name": "哈药股份",
+      "score": 75.5,
+      "signal": "偏多",
+      "signal_key": "bullish",
+      "momentum_score": 11.6,
+      "momentum_signal": "偏弱",
+      "factors": {
+        "rsi": 75,
+        "drawdown": 75,
+        "deviation": 87,
+        "position": 95,
+        "volume": 64,
+        "volatility": 0
+      },
+      "indicators": {
+        "rsi": 31.4,
+        "mom20": -9.88,
+        "deviation": -7.31,
+        "pos60": 5.1,
+        "vol_ratio": 0.56,
+        "volatility": 3.78
+      },
+      "momentum_indicators": {
+        "mom20": -9.88,
+        "mom60": -38.26,
+        "rsi": 31.4,
+        "pos60": 5.1,
+        "vol_ratio": 0.56,
+        "volatility": 3.78
+      },
+      "ma_score": 27.0,
+      "ma_factors": {
+        "cross": 0,
+        "slope": 0,
+        "vol": 46,
+        "hold": 89
+      },
+      "ma_signal": "未金叉",
+      "shrink_score": 52.5,
+      "shrink_factors": {
+        "trend": 0,
+        "shrink": 81,
+        "pullback": 63,
+        "support": 78
+      },
+      "shrink_signal": "无",
+      "resonance": {
+        "count": 1,
+        "list": [
+          "超跌"
+        ]
+      }
+    },
     {
       "code": "159582",
       "name": "半导体ETF博时",
@@ -64,6 +119,61 @@
       }
     },
     {
+      "code": "600667",
+      "name": "太极实业",
+      "score": 87.1,
+      "signal": "超跌机会",
+      "signal_key": "strong",
+      "momentum_score": 12.3,
+      "momentum_signal": "偏弱",
+      "factors": {
+        "rsi": 90,
+        "drawdown": 100,
+        "deviation": 100,
+        "position": 94,
+        "volume": 49,
+        "volatility": 12
+      },
+      "indicators": {
+        "rsi": 25.4,
+        "mom20": -20.83,
+        "deviation": -9.91,
+        "pos60": 5.9,
+        "vol_ratio": 0.71,
+        "volatility": 2.69
+      },
+      "momentum_indicators": {
+        "mom20": -20.83,
+        "mom60": -37.71,
+        "rsi": 25.4,
+        "pos60": 5.9,
+        "vol_ratio": 0.71,
+        "volatility": 2.69
+      },
+      "ma_score": 30.2,
+      "ma_factors": {
+        "cross": 0,
+        "slope": 0,
+        "vol": 57,
+        "hold": 94
+      },
+      "ma_signal": "未金叉",
+      "shrink_score": 41.5,
+      "shrink_factors": {
+        "trend": 0,
+        "shrink": 65,
+        "pullback": 49,
+        "support": 61
+      },
+      "shrink_signal": "无",
+      "resonance": {
+        "count": 1,
+        "list": [
+          "超跌"
+        ]
+      }
+    },
+    {
       "code": "601700",
       "name": "风范股份",
       "score": 57.4,
@@ -109,59 +219,6 @@
         "shrink": 23,
         "pullback": 99,
         "support": 96
-      },
-      "shrink_signal": "无",
-      "resonance": {
-        "count": 0,
-        "list": []
-      }
-    },
-    {
-      "code": "001289",
-      "name": "龙源电力",
-      "score": 53.8,
-      "signal": "中性",
-      "signal_key": "neutral",
-      "momentum_score": 21.8,
-      "momentum_signal": "偏弱",
-      "factors": {
-        "rsi": 60,
-        "drawdown": 47,
-        "deviation": 49,
-        "position": 66,
-        "volume": 30,
-        "volatility": 87
-      },
-      "indicators": {
-        "rsi": 42.7,
-        "mom20": 1.01,
-        "deviation": 0.28,
-        "pos60": 34.1,
-        "vol_ratio": 0.9,
-        "volatility": 0.84
-      },
-      "momentum_indicators": {
-        "mom20": 1.01,
-        "mom60": -6.42,
-        "rsi": 42.7,
-        "pos60": 34.1,
-        "vol_ratio": 0.9,
-        "volatility": 0.84
-      },
-      "ma_score": 27.2,
-      "ma_factors": {
-        "cross": 0,
-        "slope": 0,
-        "vol": 77,
-        "hold": 59
-      },
-      "ma_signal": "未金叉",
-      "shrink_score": 41.3,
-      "shrink_factors": {
-        "trend": 0,
-        "shrink": 35,
-        "pullback": 57,
-        "support": 97
       },
       "shrink_signal": "无",
       "resonance": {
@@ -225,58 +282,56 @@
       }
     },
     {
-      "code": "600664",
-      "name": "哈药股份",
-      "score": 75.5,
-      "signal": "偏多",
-      "signal_key": "bullish",
-      "momentum_score": 11.6,
+      "code": "001289",
+      "name": "龙源电力",
+      "score": 53.8,
+      "signal": "中性",
+      "signal_key": "neutral",
+      "momentum_score": 21.8,
       "momentum_signal": "偏弱",
       "factors": {
-        "rsi": 75,
-        "drawdown": 75,
-        "deviation": 87,
-        "position": 95,
-        "volume": 64,
-        "volatility": 0
+        "rsi": 60,
+        "drawdown": 47,
+        "deviation": 49,
+        "position": 66,
+        "volume": 30,
+        "volatility": 87
       },
       "indicators": {
-        "rsi": 31.4,
-        "mom20": -9.88,
-        "deviation": -7.31,
-        "pos60": 5.1,
-        "vol_ratio": 0.56,
-        "volatility": 3.78
+        "rsi": 42.7,
+        "mom20": 1.01,
+        "deviation": 0.28,
+        "pos60": 34.1,
+        "vol_ratio": 0.9,
+        "volatility": 0.84
       },
       "momentum_indicators": {
-        "mom20": -9.88,
-        "mom60": -38.26,
-        "rsi": 31.4,
-        "pos60": 5.1,
-        "vol_ratio": 0.56,
-        "volatility": 3.78
+        "mom20": 1.01,
+        "mom60": -6.42,
+        "rsi": 42.7,
+        "pos60": 34.1,
+        "vol_ratio": 0.9,
+        "volatility": 0.84
       },
-      "ma_score": 27.0,
+      "ma_score": 27.2,
       "ma_factors": {
         "cross": 0,
         "slope": 0,
-        "vol": 46,
-        "hold": 89
+        "vol": 77,
+        "hold": 59
       },
       "ma_signal": "未金叉",
-      "shrink_score": 52.5,
+      "shrink_score": 41.3,
       "shrink_factors": {
         "trend": 0,
-        "shrink": 81,
-        "pullback": 63,
-        "support": 78
+        "shrink": 35,
+        "pullback": 57,
+        "support": 97
       },
       "shrink_signal": "无",
       "resonance": {
-        "count": 1,
-        "list": [
-          "超跌"
-        ]
+        "count": 0,
+        "list": []
       }
     },
     {
@@ -385,6 +440,61 @@
         "list": [
           "超跌",
           "缩量"
+        ]
+      }
+    },
+    {
+      "code": "688036",
+      "name": "传音控股",
+      "score": 39.4,
+      "signal": "偏空",
+      "signal_key": "bearish",
+      "momentum_score": 61.0,
+      "momentum_signal": "偏强",
+      "factors": {
+        "rsi": 45,
+        "drawdown": 44,
+        "deviation": 33,
+        "position": 33,
+        "volume": 44,
+        "volatility": 24
+      },
+      "indicators": {
+        "rsi": 54.7,
+        "mom20": 2.21,
+        "deviation": 3.3,
+        "pos60": 67.1,
+        "vol_ratio": 0.76,
+        "volatility": 2.4
+      },
+      "momentum_indicators": {
+        "mom20": 2.21,
+        "mom60": 30.41,
+        "rsi": 54.7,
+        "pos60": 67.1,
+        "vol_ratio": 0.76,
+        "volatility": 2.4
+      },
+      "ma_score": 42.1,
+      "ma_factors": {
+        "cross": 62,
+        "slope": 0,
+        "vol": 63,
+        "hold": 39
+      },
+      "ma_signal": "未金叉",
+      "shrink_score": 40.9,
+      "shrink_factors": {
+        "trend": 0,
+        "shrink": 55,
+        "pullback": 27,
+        "support": 95
+      },
+      "shrink_signal": "无",
+      "resonance": {
+        "count": 1,
+        "list": [
+          "动量"
         ]
       }
     },
@@ -500,116 +610,6 @@
       }
     },
     {
-      "code": "600350",
-      "name": "山东高速",
-      "score": 45.2,
-      "signal": "中性",
-      "signal_key": "neutral",
-      "momentum_score": 39.9,
-      "momentum_signal": "偏弱",
-      "factors": {
-        "rsi": 30,
-        "drawdown": 47,
-        "deviation": 43,
-        "position": 68,
-        "volume": 39,
-        "volatility": 65
-      },
-      "indicators": {
-        "rsi": 64.4,
-        "mom20": 1.13,
-        "deviation": 1.36,
-        "pos60": 32.0,
-        "vol_ratio": 0.81,
-        "volatility": 1.38
-      },
-      "momentum_indicators": {
-        "mom20": 1.13,
-        "mom60": 4.58,
-        "rsi": 64.4,
-        "pos60": 32.0,
-        "vol_ratio": 0.81,
-        "volatility": 1.38
-      },
-      "ma_score": 62.8,
-      "ma_factors": {
-        "cross": 81,
-        "slope": 0,
-        "vol": 80,
-        "hold": 92
-      },
-      "ma_signal": "金叉",
-      "shrink_score": 33.4,
-      "shrink_factors": {
-        "trend": 0,
-        "shrink": 30,
-        "pullback": 46,
-        "support": 76
-      },
-      "shrink_signal": "无",
-      "resonance": {
-        "count": 1,
-        "list": [
-          "金叉"
-        ]
-      }
-    },
-    {
-      "code": "600667",
-      "name": "太极实业",
-      "score": 87.1,
-      "signal": "超跌机会",
-      "signal_key": "strong",
-      "momentum_score": 12.3,
-      "momentum_signal": "偏弱",
-      "factors": {
-        "rsi": 90,
-        "drawdown": 100,
-        "deviation": 100,
-        "position": 94,
-        "volume": 49,
-        "volatility": 12
-      },
-      "indicators": {
-        "rsi": 25.4,
-        "mom20": -20.83,
-        "deviation": -9.91,
-        "pos60": 5.9,
-        "vol_ratio": 0.71,
-        "volatility": 2.69
-      },
-      "momentum_indicators": {
-        "mom20": -20.83,
-        "mom60": -37.71,
-        "rsi": 25.4,
-        "pos60": 5.9,
-        "vol_ratio": 0.71,
-        "volatility": 2.69
-      },
-      "ma_score": 30.2,
-      "ma_factors": {
-        "cross": 0,
-        "slope": 0,
-        "vol": 57,
-        "hold": 94
-      },
-      "ma_signal": "未金叉",
-      "shrink_score": 41.5,
-      "shrink_factors": {
-        "trend": 0,
-        "shrink": 65,
-        "pullback": 49,
-        "support": 61
-      },
-      "shrink_signal": "无",
-      "resonance": {
-        "count": 1,
-        "list": [
-          "超跌"
-        ]
-      }
-    },
-    {
       "code": "600011",
       "name": "华能国际",
       "score": 42.4,
@@ -716,6 +716,61 @@
       }
     },
     {
+      "code": "600350",
+      "name": "山东高速",
+      "score": 45.2,
+      "signal": "中性",
+      "signal_key": "neutral",
+      "momentum_score": 39.9,
+      "momentum_signal": "偏弱",
+      "factors": {
+        "rsi": 30,
+        "drawdown": 47,
+        "deviation": 43,
+        "position": 68,
+        "volume": 39,
+        "volatility": 65
+      },
+      "indicators": {
+        "rsi": 64.4,
+        "mom20": 1.13,
+        "deviation": 1.36,
+        "pos60": 32.0,
+        "vol_ratio": 0.81,
+        "volatility": 1.38
+      },
+      "momentum_indicators": {
+        "mom20": 1.13,
+        "mom60": 4.58,
+        "rsi": 64.4,
+        "pos60": 32.0,
+        "vol_ratio": 0.81,
+        "volatility": 1.38
+      },
+      "ma_score": 62.8,
+      "ma_factors": {
+        "cross": 81,
+        "slope": 0,
+        "vol": 80,
+        "hold": 92
+      },
+      "ma_signal": "金叉",
+      "shrink_score": 33.4,
+      "shrink_factors": {
+        "trend": 0,
+        "shrink": 30,
+        "pullback": 46,
+        "support": 76
+      },
+      "shrink_signal": "无",
+      "resonance": {
+        "count": 1,
+        "list": [
+          "金叉"
+        ]
+      }
+    },
+    {
       "code": "600584",
       "name": "长电科技",
       "score": 79.3,
@@ -771,59 +826,6 @@
       }
     },
     {
-      "code": "000725",
-      "name": "京东方A",
-      "score": 60.2,
-      "signal": "中性",
-      "signal_key": "neutral",
-      "momentum_score": 21.6,
-      "momentum_signal": "偏弱",
-      "factors": {
-        "rsi": 60,
-        "drawdown": 68,
-        "deviation": 60,
-        "position": 89,
-        "volume": 7,
-        "volatility": 44
-      },
-      "indicators": {
-        "rsi": 41.3,
-        "mom20": -7.28,
-        "deviation": -1.95,
-        "pos60": 11.3,
-        "vol_ratio": 1.13,
-        "volatility": 1.91
-      },
-      "momentum_indicators": {
-        "mom20": -7.28,
-        "mom60": -23.64,
-        "rsi": 41.3,
-        "pos60": 11.3,
-        "vol_ratio": 1.13,
-        "volatility": 1.91
-      },
-      "ma_score": 27.8,
-      "ma_factors": {
-        "cross": 0,
-        "slope": 0,
-        "vol": 88,
-        "hold": 51
-      },
-      "ma_signal": "未金叉",
-      "shrink_score": 42.4,
-      "shrink_factors": {
-        "trend": 0,
-        "shrink": 18,
-        "pullback": 90,
-        "support": 95
-      },
-      "shrink_signal": "无",
-      "resonance": {
-        "count": 0,
-        "list": []
-      }
-    },
-    {
       "code": "002491",
       "name": "通鼎互联",
       "score": 43.9,
@@ -869,6 +871,59 @@
         "shrink": 0,
         "pullback": 15,
         "support": 99
+      },
+      "shrink_signal": "无",
+      "resonance": {
+        "count": 0,
+        "list": []
+      }
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "score": 60.2,
+      "signal": "中性",
+      "signal_key": "neutral",
+      "momentum_score": 21.6,
+      "momentum_signal": "偏弱",
+      "factors": {
+        "rsi": 60,
+        "drawdown": 68,
+        "deviation": 60,
+        "position": 89,
+        "volume": 7,
+        "volatility": 44
+      },
+      "indicators": {
+        "rsi": 41.3,
+        "mom20": -7.28,
+        "deviation": -1.95,
+        "pos60": 11.3,
+        "vol_ratio": 1.13,
+        "volatility": 1.91
+      },
+      "momentum_indicators": {
+        "mom20": -7.28,
+        "mom60": -23.64,
+        "rsi": 41.3,
+        "pos60": 11.3,
+        "vol_ratio": 1.13,
+        "volatility": 1.91
+      },
+      "ma_score": 27.8,
+      "ma_factors": {
+        "cross": 0,
+        "slope": 0,
+        "vol": 88,
+        "hold": 51
+      },
+      "ma_signal": "未金叉",
+      "shrink_score": 42.4,
+      "shrink_factors": {
+        "trend": 0,
+        "shrink": 18,
+        "pullback": 90,
+        "support": 95
       },
       "shrink_signal": "无",
       "resonance": {
@@ -928,61 +983,6 @@
         "count": 1,
         "list": [
           "金叉"
-        ]
-      }
-    },
-    {
-      "code": "688036",
-      "name": "传音控股",
-      "score": 39.4,
-      "signal": "偏空",
-      "signal_key": "bearish",
-      "momentum_score": 61.0,
-      "momentum_signal": "偏强",
-      "factors": {
-        "rsi": 45,
-        "drawdown": 44,
-        "deviation": 33,
-        "position": 33,
-        "volume": 44,
-        "volatility": 24
-      },
-      "indicators": {
-        "rsi": 54.7,
-        "mom20": 2.21,
-        "deviation": 3.3,
-        "pos60": 67.1,
-        "vol_ratio": 0.76,
-        "volatility": 2.4
-      },
-      "momentum_indicators": {
-        "mom20": 2.21,
-        "mom60": 30.41,
-        "rsi": 54.7,
-        "pos60": 67.1,
-        "vol_ratio": 0.76,
-        "volatility": 2.4
-      },
-      "ma_score": 42.1,
-      "ma_factors": {
-        "cross": 62,
-        "slope": 0,
-        "vol": 63,
-        "hold": 39
-      },
-      "ma_signal": "未金叉",
-      "shrink_score": 40.9,
-      "shrink_factors": {
-        "trend": 0,
-        "shrink": 55,
-        "pullback": 27,
-        "support": 95
-      },
-      "shrink_signal": "无",
-      "resonance": {
-        "count": 1,
-        "list": [
-          "动量"
         ]
       }
     }
