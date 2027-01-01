@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 15:47:17",
-  "date": "20270101",
+  "updated_at": "2027-01-02 00:07:01",
+  "date": "20270102",
   "zt_count": 77,
   "tiers": {
     "S": [
@@ -939,25 +939,20 @@
   "break_low": [],
   "sentiment": {
     "today": {
-      "date": "20270101",
+      "date": "20270102",
       "zt_count": 77,
       "max_lbc": 3,
-      "state": "回暖"
+      "state": "活跃"
     },
     "state_machine": {
-      "state": "回暖",
+      "state": "活跃",
       "prev_state": "活跃",
-      "direction": "降温",
-      "position_advice": "仓位≤50%，超跌+龙头低吸",
+      "direction": "平稳",
+      "position_advice": "仓位≤70%，龙头战法/强势动量",
       "zbc_rate": 0.481,
       "today_raw": "回暖"
     },
     "history": [
-      {
-        "date": "20261110",
-        "zt_count": 54,
-        "max_lbc": 6
-      },
       {
         "date": "20261111",
         "zt_count": 85,
@@ -1152,13 +1147,18 @@
         "date": "20270101",
         "zt_count": 77,
         "max_lbc": 3
+      },
+      {
+        "date": "20270102",
+        "zt_count": 77,
+        "max_lbc": 3
       }
     ],
     "trend": {
-      "zt5": 56.6,
-      "zt20": 55.6,
-      "rising": false,
-      "desc": "情绪平稳（5日均56.6 vs 20日均55.6）"
+      "zt5": 63.2,
+      "zt20": 57.0,
+      "rising": true,
+      "desc": "情绪升温（5日均63.2 vs 20日均57.0）"
     }
   }
 }
